@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
         selectedService: null,
         selectedDate: null,
         selectedTime: null,
+        mailtoUrl: '',
         currentMonth: new Date().getMonth(),
         currentYear:  new Date().getFullYear(),
     };
@@ -171,6 +172,7 @@ document.addEventListener('DOMContentLoaded', function () {
         document.querySelectorAll('.cal-day.selected').forEach(c => c.classList.remove('selected'));
         el.classList.add('selected');
         state.selectedDate = dateStr;
+        state.selectedTime = null;
 
         const formatted =
             day + ' ' + monthNames[state.currentMonth] + ' ' + state.currentYear;
@@ -181,6 +183,12 @@ document.addEventListener('DOMContentLoaded', function () {
         const rd = document.getElementById('summary-date').parentElement.querySelector('.readonly-display');
         rd.textContent  = formatted;
         rd.classList.add('filled');
+
+        document.getElementById('summary-time').textContent = 'Non ancora selezionata';
+        document.getElementById('sum-time-v').textContent = '—';
+        const timeDisp = document.getElementById('summary-time').parentElement.querySelector('.readonly-display');
+        timeDisp.textContent = 'Non ancora selezionata';
+        timeDisp.classList.remove('filled');
 
         renderTimeSlots(dateStr);
 
@@ -204,11 +212,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
         if      (dow === 0) { return; }
         else if (dow === 6) { minH = 12; maxH = 17; }
-        else                { minH = 10; maxH = 24; }
+        else                { minH = 10; maxH = 23; }
 
         for (let h = minH; h <= maxH; h++) {
             for (const m of [0, 30]) {
-                if (h === 24 && m === 30) continue;
                 const timeStr = pad(h) + ':' + (m === 0 ? '00' : '30');
                 const key     = dateStr + '-' + timeStr;
                 const isBooked = bookedSlots.includes(key);
@@ -245,17 +252,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function formatTime(t) {
         const [h, m] = t.split(':').map(Number);
-        const suffix = h >= 12 ? 'PM' : 'AM';
-        const h12    = h % 12 || 12;
-        return h12 + ':' + pad(m) + ' ' + suffix;
+        return pad(h) + ':' + pad(m);
     }
 
     // ── Studio selection ──
     window.selectStudio = function (studio) {
         state.selectedStudio = studio;
 
-        document.querySelectorAll('.studio-card').forEach(c => c.classList.remove('selected'));
-        document.querySelector('.studio-card[data-studio="' + studio + '"]').classList.add('selected');
+        document.querySelectorAll('.studio-card').forEach(c => {
+            const isSelected = c.getAttribute('data-studio') === studio;
+            c.classList.toggle('selected', isSelected);
+            c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        });
 
         const name = studio === 'SP' ? 'Studio SP' : 'Studio PSG';
         document.getElementById('summary-studio').textContent = name;
@@ -270,6 +278,19 @@ document.addEventListener('DOMContentLoaded', function () {
             block    : 'start'
         });
     };
+
+    document.querySelectorAll('.studio-card').forEach(card => {
+        card.addEventListener('click', function () {
+            window.selectStudio(this.getAttribute('data-studio'));
+        });
+
+        card.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                window.selectStudio(this.getAttribute('data-studio'));
+            }
+        });
+    });
 
     // ── Service selection ──
     window.selectService = function () {
@@ -342,10 +363,10 @@ document.addEventListener('DOMContentLoaded', function () {
         emailRegex.test(this.value.trim()) ? clearError(this) : showError(this, 'Inserisci un email valida');
     });
 
-    // ── Confirm booking ──
+    // ── Booking request ──
     window.confirmBooking = function () {
         // Step &amp; selection checks
-        if (!state.selectedStudio)  return scrollToError('Seleziona uno studio prima di confermare.', 'studio-selection');
+        if (!state.selectedStudio)  return scrollToError('Seleziona uno studio prima di inviare la richiesta.', 'studio-selection');
         if (!state.selectedService) return scrollToError('Seleziona un servizio.', 'service-selection');
         if (!state.selectedDate)    return scrollToError('Seleziona una data.', 'calendar-wrapper');
         if (!state.selectedTime)    return scrollToError('Seleziona un orario.', 'time-slots-wrapper');
@@ -367,7 +388,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         if (!ok) return scrollToError('Compila tutti i campi obbligatori.', 'form-wrapper');
 
-        // Build mailto
+        // Build mailto request. The user still needs to send the email from their device.
         const serviceOpt  = document.getElementById('service-select').selectedOptions[0];
         const serviceName = serviceOpt.text.split(' \u2014 ')[0];
         const priceRaw    = serviceOpt.getAttribute('data-price')  || '';
@@ -383,9 +404,7 @@ document.addEventListener('DOMContentLoaded', function () {
         document.getElementById('modal-time').textContent    = formatTime(state.selectedTime);
         document.getElementById('modal-artist').textContent  = artist.value.trim();
 
-        document.getElementById('modalOverlay')?.classList.add('visible');
-
-        const subject = encodeURIComponent('Nuova prenotazione sessione - Empire24Records');
+        const subject = encodeURIComponent('Nuova richiesta di prenotazione sessione - Empire24Records');
         const body = encodeURIComponent(
             'Nuova richiesta di prenotazione:\n\n' +
             'Nome artista: '  + artist.value.trim() + '\n' +
@@ -395,7 +414,7 @@ document.addEventListener('DOMContentLoaded', function () {
             'Studio scelto: ' + s + '\n' +
             'Servizio scelto: ' + serviceName + '\n' +
             'Data: ' + state.selectedDate + '\n' +
-            'Ora: ' + state.selectedTime + '\n' +
+            'Ora: ' + formatTime(state.selectedTime) + '\n' +
             'Durata: ' + (document.getElementById('duration')?.value || '—') + '\n' +
             'Prezzo indicativo: ' + priceLabel + '\n\n' +
             'Link Spotify: '     + (document.getElementById('spotifyLink').value.trim()  || '—') + '\n' +
@@ -404,13 +423,19 @@ document.addEventListener('DOMContentLoaded', function () {
             'Note sul progetto:\n' + (document.getElementById('projectNotes').value.trim() || '—') + '\n' +
             (document.getElementById('promoCode').value.trim()
                 ? '\nCodice promo: ' + document.getElementById('promoCode').value.trim() + '\n' : '') +
-            '\nMetodo pagamento:\nPagamento in studio.'
+            '\nStato richiesta:\nIn attesa di conferma da parte dello studio.\n\n' +
+            'Nota:\nLa sessione sarà confermata solo dopo la risposta dello studio.'
         );
 
+        state.mailtoUrl = 'mailto:empire24records@gmail.com?subject=' + subject + '&body=' + body;
+        window.location.href = state.mailtoUrl;
+
         setTimeout(() => {
-            window.location.href = 'mailto:empire24records@gmail.com?subject=' + subject + '&body=' + body;
-        }, 800);
+            document.getElementById('modalOverlay')?.classList.add('visible');
+        }, 500);
     };
+
+    document.getElementById('confirm-booking')?.addEventListener('click', window.confirmBooking);
 
     function scrollToError(msg, id) {
         const el = document.getElementById(id);
@@ -428,6 +453,8 @@ document.addEventListener('DOMContentLoaded', function () {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
+    document.getElementById('newBookingBtn')?.addEventListener('click', window.newBooking);
+
     document.getElementById('modalOverlay')?.addEventListener('click', function (e) {
         if (e.target === this) this.classList.remove('visible');
     });
@@ -437,8 +464,12 @@ document.addEventListener('DOMContentLoaded', function () {
         state.selectedService = null;
         state.selectedDate    = null;
         state.selectedTime    = null;
+        state.mailtoUrl       = '';
 
-        document.querySelectorAll('.studio-card').forEach(c => c.classList.remove('selected'));
+        document.querySelectorAll('.studio-card').forEach(c => {
+            c.classList.remove('selected');
+            c.setAttribute('aria-pressed', 'false');
+        });
         document.getElementById('service-select').value       = '';
         document.getElementById('service-info').style.display = 'none';
         document.getElementById('time-slots-wrapper').style.display = 'none';

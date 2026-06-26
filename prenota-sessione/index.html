@@ -97,7 +97,7 @@
             </div>
             <div class="studios-grid">
                 <!-- Studio SP -->
-                <div class="studio-card" data-studio="SP" onclick="selectStudio('SP')" tabindex="0" role="button" aria-label="Seleziona Studio SP">
+                <div class="studio-card" data-studio="SP" tabindex="0" role="button" aria-label="Seleziona Studio SP" aria-pressed="false">
                     <div class="studio-card-header">
                         <div class="studio-icon">
                             <i class="fas fa-microphone-alt"></i>
@@ -123,7 +123,7 @@
                     </div>
                 </div>
                 <!-- Studio PSG -->
-                <div class="studio-card" data-studio="PSG" onclick="selectStudio('PSG')" tabindex="0" role="button" aria-label="Seleziona Studio PSG">
+                <div class="studio-card" data-studio="PSG" tabindex="0" role="button" aria-label="Seleziona Studio PSG" aria-pressed="false">
                     <div class="studio-card-header">
                         <div class="studio-icon">
                             <i class="fas fa-sliders-h"></i>
@@ -241,6 +241,10 @@
                             <i class="fas fa-clock"></i>
                             <span>Orari disponibili</span>
                         </div>
+                        <p class="availability-note">
+                            <i class="fas fa-info-circle"></i>
+                            La disponibilit&agrave; mostrata &egrave; indicativa. La sessione sar&agrave; confermata solo dopo la risposta dello studio.
+                        </p>
                         <div class="time-slots" id="time-slots"></div>
                         <p class="time-hint"><i class="fas fa-lock"></i> Gli slot segnati come "Occupato" non sono disponibili.</p>
                     </div>
@@ -373,14 +377,14 @@
                         <span class="sum-value" id="sum-price-v">&mdash;</span>
                     </div>
                     <div class="summary-item" id="sum-payment">
-                        <i class="fas fa-credit-card"></i>
-                        <span class="sum-label">Pagamento:</span>
-                        <span class="sum-value payment-badge">In studio</span>
+                        <i class="fas fa-hourglass-half"></i>
+                        <span class="sum-label">Stato richiesta:</span>
+                        <span class="sum-value payment-badge">In attesa di conferma</span>
                     </div>
                 </div>
                 <div class="summary-action">
-                    <button class="btn btn-primary" id="confirm-booking" onclick="confirmBooking()">
-                        <i class="fas fa-check"></i> Conferma Prenotazione
+                    <button class="btn btn-primary" id="confirm-booking">
+                        <i class="fas fa-paper-plane"></i> Invia richiesta di prenotazione
                     </button>
                 </div>
             </div>
@@ -399,9 +403,9 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <i class="fas fa-question-circle"></i>
-                        <h4>La prenotazione &egrave; confermata subito?</h4>
+                        <h4>La richiesta &egrave; confermata subito?</h4>
                     </div>
-                    <p class="faq-answer">Riceviamo la tua richiesta e ti ricontattiamo per confermare definitivamente lo slot. La prenotazione &egrave; considerata definitiva solo dopo la conferma da parte del team Empire24Records.</p>
+                    <p class="faq-answer">Riceviamo la tua richiesta e ti ricontattiamo per confermare definitivamente lo slot. La sessione &egrave; considerata confermata solo dopo la risposta del team Empire24Records.</p>
                 </div>
                 <div class="faq-item">
                     <div class="faq-question">
@@ -429,7 +433,7 @@
                         <i class="fas fa-question-circle"></i>
                         <h4>Gli orari sono sempre disponibili?</h4>
                     </div>
-                    <p class="faq-answer">La disponibilit&agrave; mostrata &egrave; simulata. Il team Empire24Records controlla e conferma lo slot definitivo dopo aver ricevuto la tua richiesta.</p>
+                    <p class="faq-answer">La disponibilit&agrave; mostrata &egrave; indicativa. Il team Empire24Records controlla e conferma lo slot definitivo dopo aver ricevuto la tua richiesta.</p>
                 </div>
                 <div class="faq-item">
                     <div class="faq-question">
@@ -475,9 +479,9 @@
                     <h4>Social</h4>
                     <div class="social-links">
                         <a href="https://www.instagram.com/empire24records" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
-                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-spotify"></i></a>
-                        <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-soundcloud"></i></a>
+                        <span class="social-link-disabled" aria-label="YouTube non ancora disponibile"><i class="fab fa-youtube"></i></span>
+                        <span class="social-link-disabled" aria-label="Spotify non ancora disponibile"><i class="fab fa-spotify"></i></span>
+                        <span class="social-link-disabled" aria-label="SoundCloud non ancora disponibile"><i class="fab fa-soundcloud"></i></span>
                     </div>
                 </div>
             </div>
@@ -499,8 +503,8 @@
             <div class="modal-icon">
                 <i class="fas fa-check-circle"></i>
             </div>
-            <h2 class="modal-title" id="modalTitle">Prenotazione ricevuta</h2>
-            <p class="modal-text">La tua richiesta è stata preparata correttamente. Ti ricontatteremo per confermare definitivamente lo slot scelto.</p>
+            <h2 class="modal-title" id="modalTitle">Richiesta preparata</h2>
+            <p class="modal-text">Abbiamo preparato l'email con i dettagli della richiesta. Invia l'email precompilata dal tuo dispositivo: la sessione rester&agrave; in attesa di conferma fino alla risposta dello studio.</p>
             <div class="modal-summary" id="modalSummary">
                 <div class="modal-summary-item">
                     <i class="fas fa-microphone-alt"></i>
@@ -525,13 +529,13 @@
             </div>
             <p class="modal-note">
                 <i class="fas fa-info-circle"></i>
-                La disponibilit&agrave; &egrave; simulata. La conferma finale arriver&agrave; dal team Empire24Records.
+                La disponibilit&agrave; mostrata &egrave; indicativa. Se il client email non si apre, scrivi a <a href="mailto:empire24records@gmail.com">empire24records@gmail.com</a> indicando studio, servizio, data, orario e contatti.
             </p>
             <div class="modal-buttons">
                 <a href="../" class="btn btn-primary btn-full">
                     <i class="fas fa-home"></i> Torna alla Home
                 </a>
-                <button class="btn btn-outline btn-full" onclick="newBooking()">
+                <button class="btn btn-outline btn-full" id="newBookingBtn">
                     <i class="fas fa-plus"></i> Nuova Prenotazione
                 </button>
             </div>
