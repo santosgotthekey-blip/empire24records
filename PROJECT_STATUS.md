@@ -33,6 +33,8 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 - Rimossi i vecchi file orfani della prenotazione che contenevano riferimenti alla logica precedente.
 - Aggiunta base SEO pre-deploy: `robots.txt`, `sitemap.xml`, meta social e dati strutturati essenziali.
 - Aggiunte pagine legali essenziali: privacy e termini prenotazione.
+- Aggiunti favicon e touch icon usando il logo gia presente.
+- Alleggerita la home in direzione label: navigazione piu chiara, servizi creativi e prezzi non confermati rimossi dalle preview beat.
 
 ## Non toccare senza conferma
 
@@ -46,15 +48,12 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 ## Prossime task consigliate
 
 1. Revisione contenuti home:
-   - rendere la home ancora piu centrata su Empire24 Records come label;
    - chiarire artisti, release e servizi reali;
    - evitare placeholder visibili non confermati.
 
-2. Preparazione pubblicazione:
-   - test locale completo;
-   - revisione diff;
-   - commit locale;
-   - push solo dopo approvazione.
+2. Open Graph dedicata:
+   - creare un'immagine social specifica per condivisioni;
+   - sostituire l'uso generico del logo come preview.
 
 3. Controllo DNS separato:
    - verificare il dominio root senza `www` nel pannello provider;
