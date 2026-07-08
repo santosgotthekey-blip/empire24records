@@ -318,7 +318,7 @@ ul {
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: 35px;
+    gap: 26px;
 }
 
 .nav-link {
@@ -585,6 +585,13 @@ ul {
     font-size: 4rem;
     color: var(--neon-purple);
     opacity: 0.5;
+}
+
+.visual-placeholder img {
+    width: min(180px, 70%);
+    aspect-ratio: 1;
+    object-fit: contain;
+    filter: drop-shadow(0 0 18px rgba(155, 89, 182, 0.45));
 }
 
 .visual-placeholder span {
@@ -1404,6 +1411,77 @@ ul {
 
 .footer-credit a {
     color: var(--neon-green);
+}
+
+/* Legal pages */
+.legal-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 20% 0%, rgba(155, 89, 182, 0.14), transparent 32%),
+        radial-gradient(circle at 90% 18%, rgba(57, 255, 20, 0.08), transparent 28%),
+        var(--black);
+}
+
+.legal-main {
+    width: min(920px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.legal-back {
+    display: inline-flex;
+    margin-bottom: 28px;
+    color: var(--neon-green);
+    font-weight: 700;
+}
+
+.legal-kicker {
+    color: var(--neon-purple);
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.legal-main h1 {
+    margin-top: 12px;
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 8vw, 4.5rem);
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.legal-updated {
+    margin-top: 16px;
+    color: var(--text-gray);
+}
+
+.legal-section {
+    margin-top: 34px;
+    padding-top: 28px;
+    border-top: 1px solid var(--medium-gray);
+}
+
+.legal-section h2 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--white);
+}
+
+.legal-section p {
+    margin-top: 12px;
+    color: #cfcfd4;
+}
+
+.legal-section a {
+    color: var(--neon-green);
+    font-weight: 700;
+}
+
+.legal-actions {
+    margin-top: 42px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
 }
 
 .footer-credit a:hover {

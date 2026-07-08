@@ -3,550 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Prenota la tua sessione in studio da Empire24Records. Scegli tra Studio SP e Studio PSG, data, orario e servizio.">
-    <meta name="keywords" content="prenota sessione, studio registrazione, Empire24Records, beat, trap, hip-hop">
-    <title>Prenota Sessione | Empire24Records - Independent Sound. Empire Mindset.</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="description" content="La pagina prenotazioni di GOT THE KEY STUDIOS si trova ora nella landing ufficiale dello studio di Empire24 Records.">
+    <meta http-equiv="refresh" content="0; url=../got-the-key-studios/">
+    <link rel="canonical" href="https://www.empire24records.com/got-the-key-studios/">
+    <title>Prenotazioni GOT THE KEY STUDIOS | Empire24 Records</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="prenota-styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #050505;
+            --panel: #111113;
+            --line: #34343a;
+            --white: #f7f7f8;
+            --muted: #aaaab2;
+            --green: #5bd46f;
+            --purple: #a865c1;
+            --font-heading: "Orbitron", Arial, sans-serif;
+            --font-body: "Inter", Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100svh;
+            display: grid;
+            place-items: center;
+            padding: 28px;
+            background: var(--black);
+            color: var(--white);
+            font-family: var(--font-body);
+            line-height: 1.6;
+        }
+
+        main {
+            width: min(620px, 100%);
+            padding: 34px;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--panel);
+        }
+
+        p:first-child {
+            color: var(--purple);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin-top: 12px;
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 7vw, 3.4rem);
+            line-height: 1.05;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin-top: 18px;
+            color: var(--muted);
+        }
+
+        a {
+            min-height: 48px;
+            margin-top: 26px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            border-radius: 4px;
+            background: var(--green);
+            color: var(--black);
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--purple);
+            outline-offset: 4px;
+        }
+    </style>
+    <script>
+        window.location.replace("../got-the-key-studios/");
+    </script>
 </head>
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-dot" id="cursorDot"></div>
-
-    <!-- Loading Screen -->
-    <div class="loader" id="loader">
-        <div class="loader-content">
-            <div class="loader-logo">
-                <span class="loader-text">EMPIRE</span><span class="loader-accent">24</span>
-            </div>
-            <div class="loader-bar">
-                <div class="loader-progress"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="../" class="nav-logo">
-                <img src="../Foto sito/logo.png" alt="Empire24Records" class="nav-logo-img">
-            </a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span class="hamburger"></span>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <button class="nav-close" id="navClose" aria-label="Chiudi menu">
-                    <i class="fas fa-times"></i>
-                </button>
-                <li><a href="../" class="nav-link">Home</a></li>
-                <li><a href="../#about" class="nav-link">Chi Siamo</a></li>
-                <li><a href="../#services" class="nav-link">Servizi</a></li>
-                <li><a href="../#beats" class="nav-link">Beats</a></li>
-                <li><a href="../#artists" class="nav-link">Artisti</a></li>
-                <li><a href="../#contact" class="nav-link">Contatti</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="booking-hero" id="home">
-        <div class="booking-hero-bg">
-            <div class="booking-hero-particles" id="particles"></div>
-        </div>
-        <div class="booking-hero-overlay"></div>
-        <div class="booking-hero-content">
-            <div class="hero-badge">
-                <i class="fas fa-calendar-alt"></i>
-                <span>Richiesta Prenotazione</span>
-            </div>
-            <h1 class="hero-title">
-                <span class="title-main">Prenota la tua <span class="title-accent">sessione</span></span>
-            </h1>
-            <p class="hero-tagline">Scegli lo studio, seleziona l'orario e inviaci la tua richiesta.</p>
-            <div class="hero-studio-badges">
-                <div class="studio-hero-badge">
-                    <i class="fas fa-microphone"></i>
-                    <span>Studio SP</span>
-                </div>
-                <div class="studio-hero-badge">
-                    <i class="fas fa-sliders-h"></i>
-                    <span>Studio PSG</span>
-                </div>
-            </div>
-            <div class="hero-buttons">
-                <a href="#studio-selection" class="btn btn-primary">
-                    <i class="fas fa-arrow-down"></i> Inizia la Prenotazione
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Studio Selection Section -->
-    <section class="studios-section" id="studio-selection">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Scegli il tuo ambiente</span>
-                <h2 class="section-title">Seleziona lo <span class="text-accent">Studio</span></h2>
-                <div class="section-line"></div>
-                <p class="section-subtitle">Due opzioni, un solo obiettivo: portare il tuo brano al livello superiore.</p>
-            </div>
-            <div class="studios-grid">
-                <!-- Studio SP -->
-                <div class="studio-card" data-studio="SP" tabindex="0" role="button" aria-label="Seleziona Studio SP" aria-pressed="false">
-                    <div class="studio-card-header">
-                        <div class="studio-icon">
-                            <i class="fas fa-microphone-alt"></i>
-                        </div>
-                        <div class="studio-check">
-                            <i class="fas fa-check-circle"></i>
-                        </div>
-                    </div>
-                    <h3 class="studio-name">Studio SP</h3>
-                    <p class="studio-desc">Ideale per recording, songwriting, sessioni vocali e sviluppo brani.</p>
-                    <div class="studio-price">
-                        <span class="price-label">Prezzo indicativo</span>
-                        <span class="price-value">Da 30&euro;/h</span>
-                    </div>
-                    <ul class="studio-features">
-                        <li><i class="fas fa-check"></i> Registrazione vocale</li>
-                        <li><i class="fas fa-check"></i> Sessione con tecnico</li>
-                        <li><i class="fas fa-check"></i> Setup rapido</li>
-                        <li><i class="fas fa-check"></i> Ideale per artisti emergenti</li>
-                    </ul>
-                    <div class="studio-card-footer">
-                        <span class="studio-cta">Seleziona Studio SP &rarr;</span>
-                    </div>
-                </div>
-                <!-- Studio PSG -->
-                <div class="studio-card" data-studio="PSG" tabindex="0" role="button" aria-label="Seleziona Studio PSG" aria-pressed="false">
-                    <div class="studio-card-header">
-                        <div class="studio-icon">
-                            <i class="fas fa-sliders-h"></i>
-                        </div>
-                        <div class="studio-check">
-                            <i class="fas fa-check-circle"></i>
-                        </div>
-                        <div class="studio-featured-badge">Pi&ugrave; Richiesto</div>
-                    </div>
-                    <h3 class="studio-name">Studio PSG</h3>
-                    <p class="studio-desc">Studio principale per recording avanzato, produzione, mix, master e sessioni complete.</p>
-                    <div class="studio-price">
-                        <span class="price-label">Prezzo indicativo</span>
-                        <span class="price-value">Da 40&euro;/h</span>
-                    </div>
-                    <ul class="studio-features">
-                        <li><i class="fas fa-check"></i> Recording professionale</li>
-                        <li><i class="fas fa-check"></i> Produzione custom</li>
-                        <li><i class="fas fa-check"></i> Mix &amp; Master</li>
-                        <li><i class="fas fa-check"></i> Sessioni complete</li>
-                    </ul>
-                    <div class="studio-card-footer">
-                        <span class="studio-cta">Seleziona Studio PSG &rarr;</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Service Selection Section -->
-    <section class="services-section" id="service-selection">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Scegli il servizio</span>
-                <h2 class="section-title">Seleziona il <span class="text-accent">Servizio</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="service-select-wrapper">
-                <label for="service-select" class="service-label">
-                    <i class="fas fa-music"></i> Servizio desiderato
-                </label>
-                <select id="service-select" class="service-select" onchange="selectService()">
-                    <option value="">Scegli un servizio...</option>
-                    <option value="registrazione-30" data-price="20" data-duration="30 minuti">Registrazione 30 minuti &mdash; 20&euro;</option>
-                    <option value="registrazione-1h" data-price="35" data-duration="1 ora">Registrazione 1 ora &mdash; 35&euro;</option>
-                    <option value="registrazione-2h" data-price="65" data-duration="2 ore">Registrazione 2 ore &mdash; 65&euro;</option>
-                    <option value="registrazione-4h" data-price="120" data-duration="4 ore">Registrazione 4 ore &mdash; 120&euro;</option>
-                    <option value="mix" data-price="80" data-duration="variabile">Mix &mdash; da 80&euro;</option>
-                    <option value="master" data-price="35" data-duration="variabile">Master &mdash; da 35&euro;</option>
-                    <option value="mix-master" data-price="110" data-duration="variabile">Mixing &amp; Mastering &mdash; da 110&euro;</option>
-                    <option value="produzione" data-price="150" data-duration="variabile">Produzione Custom &mdash; da 150&euro;</option>
-                    <option value="consulenza" data-price="50" data-duration="1 ora">Consulenza Artistica &mdash; 50&euro;</option>
-                    <option value="pacchetto" data-price="250" data-duration="variabile">Pacchetto Completo &mdash; da 250&euro;</option>
-                </select>
-                <div class="service-info" id="service-info" style="display:none;">
-                    <div class="service-info-header">
-                        <i class="fas fa-info-circle"></i>
-                        <span>Dettagli servizio</span>
-                    </div>
-                    <div class="service-info-content">
-                        <div class="service-detail">
-                            <span class="detail-label">Servizio:</span>
-                            <span class="detail-value" id="detail-name">&mdash;</span>
-                        </div>
-                        <div class="service-detail">
-                            <span class="detail-label">Prezzo indicativo:</span>
-                            <span class="detail-value detail-highlight" id="detail-price">&mdash;</span>
-                        </div>
-                        <div class="service-detail">
-                            <span class="detail-label">Durata:</span>
-                            <span class="detail-value" id="detail-duration">&mdash;</span>
-                        </div>
-                    </div>
-                    <p class="service-price-note"><i class="fas fa-info-circle"></i> I prezzi sono indicativi. Il pagamento avviene direttamente in studio.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Calendar & Booking Form Section -->
-    <section class="booking-section" id="booking-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Scegli data e orario</span>
-                <h2 class="section-title">Seleziona <span class="text-accent">Data &amp; Ora</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="booking-layout">
-                <!-- Calendar -->
-                <div class="calendar-wrapper" id="calendar-wrapper">
-                    <div class="calendar-card">
-                        <div class="calendar-header">
-                            <button class="cal-nav" id="calPrev" aria-label="Mese precedente">
-                                <i class="fas fa-chevron-left"></i>
-                            </button>
-                            <span class="cal-month" id="calMonth"></span>
-                            <button class="cal-nav" id="calNext" aria-label="Mese successivo">
-                                <i class="fas fa-chevron-right"></i>
-                            </button>
-                        </div>
-                        <div class="calendar-weekdays">
-                            <span>Lun</span><span>Mar</span><span>Mer</span><span>Gio</span><span>Ven</span><span>Sab</span><span>Dom</span>
-                        </div>
-                        <div class="calendar-days" id="calendarDays"></div>
-                        <div class="calendar-legend">
-                            <span class="legend-available"><i class="fas fa-circle"></i> Disponibile</span>
-                            <span class="legend-selected"><i class="fas fa-check-circle"></i> Selezionata</span>
-                            <span class="legend-unavailable"><i class="fas fa-times-circle"></i> Non disponibile</span>
-                            <span class="legend-booked"><i class="fas fa-lock"></i> Occupato</span>
-                        </div>
-                    </div>
-                    <!-- Time Slots -->
-                    <div class="time-slots-wrapper" id="time-slots-wrapper" style="display:none;">
-                        <div class="time-section-header">
-                            <i class="fas fa-clock"></i>
-                            <span>Orari disponibili</span>
-                        </div>
-                        <p class="availability-note">
-                            <i class="fas fa-info-circle"></i>
-                            La disponibilit&agrave; mostrata &egrave; indicativa. La sessione sar&agrave; confermata solo dopo la risposta dello studio.
-                        </p>
-                        <div class="time-slots" id="time-slots"></div>
-                        <p class="time-hint"><i class="fas fa-lock"></i> Gli slot segnati come "Occupato" non sono disponibili.</p>
-                    </div>
-                </div>
-                <!-- Booking Form -->
-                <div class="form-wrapper" id="form-wrapper">
-                    <form class="booking-form" id="bookingForm" novalidate>
-                        <div class="form-card-header">
-                            <i class="fas fa-pen"></i>
-                            <h3>Dettagli Artista</h3>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="artistName">Nome artista <span class="required">*</span></label>
-                                <input type="text" id="artistName" name="artistName" required placeholder="Il tuo nome d'arte" autocomplete="off">
-                                <span class="field-error" id="artistName-error"></span>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="fullName">Nome e cognome <span class="required">*</span></label>
-                                <input type="text" id="fullName" name="fullName" required placeholder="Nome e cognome completo" autocomplete="off">
-                                <span class="field-error" id="fullName-error"></span>
-                            </div>
-                        </div>
-                        <div class="form-row form-row-2">
-                            <div class="form-group">
-                                <label for="phone">Telefono / WhatsApp <span class="required">*</span></label>
-                                <input type="tel" id="phone" name="phone" required placeholder="+39 333 000 0000">
-                                <span class="field-error" id="phone-error"></span>
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email <span class="required">*</span></label>
-                                <input type="email" id="email" name="email" required placeholder="tuo@email.com">
-                                <span class="field-error" id="email-error"></span>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="instagram">Link Instagram</label>
-                            <input type="url" id="instagram" name="instagram" placeholder="https://instagram.com/username">
-                        </div>
-                        <div class="form-row form-row-2">
-                            <div class="form-group">
-                                <label for="spotifyLink">Link Spotify</label>
-                                <input type="url" id="spotifyLink" name="spotifyLink" placeholder="https://open.spotify.com/...">
-                            </div>
-                            <div class="form-group">
-                                <label for="youtubeLink">Link YouTube / SoundCloud</label>
-                                <input type="url" id="youtubeLink" name="youtubeLink" placeholder="https://youtube.com/...">
-                            </div>
-                        </div>
-                        <div class="form-divider">
-                            <span><i class="fas fa-th-large"></i> Riepilogo prenotazione</span>
-                        </div>
-                        <div class="form-group form-group-readonly">
-                            <label>Studio scelto</label>
-                            <div class="readonly-display" id="summary-studio">Non ancora selezionato</div>
-                        </div>
-                        <div class="form-group form-group-readonly">
-                            <label>Servizio scelto</label>
-                            <div class="readonly-display" id="summary-service">Non ancora selezionato</div>
-                        </div>
-                        <div class="form-row form-row-2">
-                            <div class="form-group form-group-readonly">
-                                <label>Data</label>
-                                <div class="readonly-display" id="summary-date">Non ancora selezionata</div>
-                            </div>
-                            <div class="form-group form-group-readonly">
-                                <label>Ora</label>
-                                <div class="readonly-display" id="summary-time">Non ancora selezionata</div>
-                            </div>
-                        </div>
-                        <div class="form-group form-group-readonly">
-                            <label>Prezzo indicativo</label>
-                            <div class="readonly-display" id="summary-price">&mdash;</div>
-                        </div>
-                        <div class="form-group">
-                            <label for="projectNotes">Note sul progetto</label>
-                            <textarea id="projectNotes" name="projectNotes" rows="4" placeholder="Descrivi brevemente il tuo progetto, stile musicale, riferimenti..."></textarea>
-                        </div>
-                        <div class="form-group">
-                            <label for="promoCode">Codice promo (se presente)</label>
-                            <input type="text" id="promoCode" name="promoCode" placeholder="Inserisci promo code...">
-                        </div>
-                        <div class="form-group">
-                            <label for="duration">Durata sessione</label>
-                            <select id="duration" name="duration">
-                                <option value="">Seleziona durata...</option>
-                                <option value="30min">30 minuti</option>
-                                <option value="1h">1 ora</option>
-                                <option value="2h">2 ore</option>
-                                <option value="4h">4 ore</option>
-                                <option value="custom">Da concordare</option>
-                            </select>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Booking Summary Bar -->
-    <div class="summary-bar" id="summary-bar">
-        <div class="container">
-            <div class="summary-content">
-                <div class="summary-items">
-                    <div class="summary-item" id="sum-studio">
-                        <i class="fas fa-microphone-alt"></i>
-                        <span class="sum-label">Studio:</span>
-                        <span class="sum-value" id="sum-studio-v">&mdash;</span>
-                    </div>
-                    <div class="summary-item" id="sum-service">
-                        <i class="fas fa-music"></i>
-                        <span class="sum-label">Servizio:</span>
-                        <span class="sum-value" id="sum-service-v">&mdash;</span>
-                    </div>
-                    <div class="summary-item" id="sum-date">
-                        <i class="fas fa-calendar-alt"></i>
-                        <span class="sum-label">Data:</span>
-                        <span class="sum-value" id="sum-date-v">&mdash;</span>
-                    </div>
-                    <div class="summary-item" id="sum-time">
-                        <i class="fas fa-clock"></i>
-                        <span class="sum-label">Ora:</span>
-                        <span class="sum-value" id="sum-time-v">&mdash;</span>
-                    </div>
-                    <div class="summary-item" id="sum-price">
-                        <i class="fas fa-euro-sign"></i>
-                        <span class="sum-label">Prezzo:</span>
-                        <span class="sum-value" id="sum-price-v">&mdash;</span>
-                    </div>
-                    <div class="summary-item" id="sum-payment">
-                        <i class="fas fa-hourglass-half"></i>
-                        <span class="sum-label">Stato richiesta:</span>
-                        <span class="sum-value payment-badge">In attesa di conferma</span>
-                    </div>
-                </div>
-                <div class="summary-action">
-                    <button class="btn btn-primary" id="confirm-booking">
-                        <i class="fas fa-paper-plane"></i> Invia richiesta di prenotazione
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- FAQ Section -->
-    <section class="faq-section" id="faq">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Domande Frequenti</span>
-                <h2 class="section-title">FAQ <span class="text-accent">Prenotazione</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="faq-grid">
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <i class="fas fa-question-circle"></i>
-                        <h4>La richiesta &egrave; confermata subito?</h4>
-                    </div>
-                    <p class="faq-answer">Riceviamo la tua richiesta e ti ricontattiamo per confermare definitivamente lo slot. La sessione &egrave; considerata confermata solo dopo la risposta del team Empire24Records.</p>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <i class="fas fa-question-circle"></i>
-                        <h4>Devo pagare online?</h4>
-                    </div>
-                    <p class="faq-answer">No. Il pagamento avviene direttamente in studio. Non &egrave; richiesto nessun pagamento anticipato online. Pagherai direttamente in studio il giorno della sessione.</p>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <i class="fas fa-question-circle"></i>
-                        <h4>Posso scegliere tra Studio SP e Studio PSG?</h4>
-                    </div>
-                    <p class="faq-answer">S&igrave;. Puoi selezionare lo studio che preferisci nella sezione di prenotazione. Studio SP &egrave; ideale per sessioni vocali e rap, Studio PSG per produzione completa, mix e master.</p>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <i class="fas fa-question-circle"></i>
-                        <h4>Posso prenotare mix, master o produzione?</h4>
-                    </div>
-                    <p class="faq-answer">S&igrave;. Dal menu servizi puoi scegliere registrazione, mix, master, produzione custom, consulenza o pacchetto completo. Tutti i servizi sono prenotabili direttamente da questa pagina.</p>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <i class="fas fa-question-circle"></i>
-                        <h4>Gli orari sono sempre disponibili?</h4>
-                    </div>
-                    <p class="faq-answer">La disponibilit&agrave; mostrata &egrave; indicativa. Il team Empire24Records controlla e conferma lo slot definitivo dopo aver ricevuto la tua richiesta.</p>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <i class="fas fa-question-circle"></i>
-                        <h4 class="faq-short">Quanto tempo passa tra la richiesta e la conferma?</h4>
-                    </div>
-                    <p class="faq-answer">Generalmente rispondiamo entro 24-48 ore lavorative. Riceverai una email o un messaggio WhatsApp per confermare la data e l'orario scelti.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="../Foto sito/logo.png" alt="Empire24Records" class="footer-logo-img">
-                    </div>
-                    <p class="footer-tagline">Independent Sound. Empire Mindset.</p>
-                    <p class="footer-desc">Label musicale indipendente e collettivo creativo per artisti emergenti.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Link Rapidi</h4>
-                    <ul>
-                        <li><a href="../">Home</a></li>
-                        <li><a href="../#about">Chi Siamo</a></li>
-                        <li><a href="../#services">Servizi</a></li>
-                        <li><a href="../#beats">Beats</a></li>
-                        <li><a href="../#artists">Artisti</a></li>
-                    </ul>
-                </div>
-                <div class="footer-services">
-                    <h4>Servizi</h4>
-                    <ul>
-                        <li><a href="../#services">Beat Leasing</a></li>
-                        <li><a href="../#services">Produzione Custom</a></li>
-                        <li><a href="../#services">Mixing &amp; Mastering</a></li>
-                    </ul>
-                </div>
-                <div class="footer-social">
-                    <h4>Social</h4>
-                    <div class="social-links">
-                        <a href="https://www.instagram.com/empire24records" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-                        <span class="social-link-disabled" aria-label="YouTube non ancora disponibile"><i class="fab fa-youtube"></i></span>
-                        <span class="social-link-disabled" aria-label="Spotify non ancora disponibile"><i class="fab fa-spotify"></i></span>
-                        <span class="social-link-disabled" aria-label="SoundCloud non ancora disponibile"><i class="fab fa-soundcloud"></i></span>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Empire24Records. Tutti i diritti riservati.</p>
-                <p class="footer-credit">Created by <a href="https://www.instagram.com/santosgotthekey" target="_blank" rel="noopener noreferrer">Santos Got The Key</a></p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Back to Top -->
-    <button class="back-to-top" id="backToTop" title="Torna su">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- Confirmation Modal -->
-    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-        <div class="modal-content" id="modalContent">
-            <div class="modal-icon">
-                <i class="fas fa-check-circle"></i>
-            </div>
-            <h2 class="modal-title" id="modalTitle">Richiesta preparata</h2>
-            <p class="modal-text">Abbiamo preparato l'email con i dettagli della richiesta. Invia l'email precompilata dal tuo dispositivo: la sessione rester&agrave; in attesa di conferma fino alla risposta dello studio.</p>
-            <div class="modal-summary" id="modalSummary">
-                <div class="modal-summary-item">
-                    <i class="fas fa-microphone-alt"></i>
-                    <span><strong>Studio:</strong> <span id="modal-studio">&mdash;</span></span>
-                </div>
-                <div class="modal-summary-item">
-                    <i class="fas fa-music"></i>
-                    <span><strong>Servizio:</strong> <span id="modal-service">&mdash;</span></span>
-                </div>
-                <div class="modal-summary-item">
-                    <i class="fas fa-calendar-alt"></i>
-                    <span><strong>Data:</strong> <span id="modal-date">&mdash;</span></span>
-                </div>
-                <div class="modal-summary-item">
-                    <i class="fas fa-clock"></i>
-                    <span><strong>Ora:</strong> <span id="modal-time">&mdash;</span></span>
-                </div>
-                <div class="modal-summary-item">
-                    <i class="fas fa-user"></i>
-                    <span><strong>Artista:</strong> <span id="modal-artist">&mdash;</span></span>
-                </div>
-            </div>
-            <p class="modal-note">
-                <i class="fas fa-info-circle"></i>
-                La disponibilit&agrave; mostrata &egrave; indicativa. Se il client email non si apre, scrivi a <a href="mailto:empire24records@gmail.com">empire24records@gmail.com</a> indicando studio, servizio, data, orario e contatti.
-            </p>
-            <div class="modal-buttons">
-                <a href="../" class="btn btn-primary btn-full">
-                    <i class="fas fa-home"></i> Torna alla Home
-                </a>
-                <button class="btn btn-outline btn-full" id="newBookingBtn">
-                    <i class="fas fa-plus"></i> Nuova Prenotazione
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Floating Instagram -->
-    <a href="https://www.instagram.com/empire24records" target="_blank" rel="noopener noreferrer" class="floating-instagram" title="Seguici su Instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-
-    <script src="prenota-script.js"></script>
+    <main>
+        <p>Prenotazioni</p>
+        <h1>GOT THE KEY STUDIOS</h1>
+        <p>Stai per essere reindirizzato alla pagina ufficiale dello studio, dove puoi inviare la richiesta tramite Cal.com o WhatsApp.</p>
+        <a href="../got-the-key-studios/">Apri la pagina ufficiale</a>
+    </main>
 </body>
 </html>

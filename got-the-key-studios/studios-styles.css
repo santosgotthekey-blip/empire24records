@@ -661,20 +661,80 @@
 }
 
 .studios-booking-layout {
-    align-items: center;
+    grid-template-columns: minmax(280px, 0.75fr) minmax(0, 1.25fr);
+    align-items: start;
 }
 
-.studios-booking-layout > div:first-child > p:last-child {
+.studios-booking-layout > div:first-child > p:not(.studios-kicker) {
     max-width: 610px;
     color: var(--studio-muted);
 }
 
-.studios-booking-action {
+.studios-booking-info {
+    margin-top: 24px;
+    padding: 18px;
+    border-left: 3px solid var(--studio-gold);
+    background: rgba(5, 5, 5, 0.48);
+}
+
+.studios-booking-info p {
+    color: #d7d7dc !important;
+    font-size: 0.9rem;
+}
+
+.studios-booking-info p + p {
+    margin-top: 10px;
+}
+
+.studios-booking-actions {
+    margin-top: 26px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.studios-booking-actions .studios-button {
+    flex: 1 1 190px;
+}
+
+.studios-booking-actions .studios-button-whatsapp {
+    width: auto;
+}
+
+.studios-booking-help {
+    margin-top: 18px;
+    font-size: 0.86rem;
+}
+
+.studios-booking-panel {
     padding: 28px;
     border: 1px solid var(--studio-line);
     border-radius: 6px;
     background: var(--studio-black);
-    text-align: center;
+}
+
+.studios-cal-header {
+    margin-bottom: 18px;
+}
+
+.studios-cal-header h3 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+}
+
+.studios-cal-header p {
+    margin-top: 8px;
+    color: var(--studio-muted);
+    font-size: 0.9rem;
+}
+
+.studios-cal-embed {
+    display: block;
+    width: 100%;
+    min-height: 720px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--studio-surface);
 }
 
 .studios-button-whatsapp {
@@ -692,10 +752,27 @@
     font-weight: 700;
 }
 
-.studios-booking-action p {
+.studios-booking-fallback {
     margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
     color: var(--studio-muted);
     font-size: 0.82rem;
+}
+
+.studios-booking-fallback p {
+    flex: 1 1 100%;
+}
+
+.studios-booking-fallback a {
+    color: var(--studio-green);
+    font-weight: 700;
+}
+
+.studios-booking-fallback a:hover {
+    color: var(--studio-purple);
 }
 
 .studios-footer {
@@ -888,12 +965,16 @@
     .studios-environment-item,
     .studios-rental-header,
     .studios-rental-content,
-    .studios-booking-action {
+    .studios-booking-panel {
         padding: 24px;
     }
 
     .studios-price-data {
         gap: 18px;
+    }
+
+    .studios-cal-embed {
+        min-height: 650px;
     }
 }
 
