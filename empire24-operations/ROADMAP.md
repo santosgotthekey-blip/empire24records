@@ -1,72 +1,96 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Roadmap operativa immediata
 
-La roadmap e stata riorganizzata per ridurre complessita e passare dai documenti generati a un sistema realmente utilizzabile.
+La roadmap privilegia processi manuali chiari, cassa, apertura minima vendibile e delega progressiva. Non sviluppare web app prima della validazione dei processi.
 
-## Fase 1 - Audit
+## P0 immediato - entro 14 giorni
 
 | Priorita | Attivita | Owner | Output | Stato |
 |---|---|---|---|---|
-| P0 | Verifica dei 196 file della prima iterazione | Santos/Codex | `AUDIT_REPORT.md` | In corso in questa iterazione |
-| P0 | Identificazione documenti canonici | Santos/Codex | Sezione README `Documenti canonici` | In corso in questa iterazione |
-| P0 | Verifica del generatore | Santos/Codex | Sezione audit + blocco generatore | In corso in questa iterazione |
-| P1 | Marcatura file duplicati o placeholder | Santos/Codex | Azioni consigliate in audit | In corso in questa iterazione |
+| P0 | Completamento minimo studio verso target 1 agosto 2026 | Santos, collaboratori quando disponibili | Checklist minimo vendibile | TO_VALIDATE |
+| P0 | Organizzazione progetti attivi, brani in uscita, lavori clienti non consegnati, master e documenti artisti attivi | Santos | Archivio P0 ordinato | CONFIRMED |
+| P0 | Verifica Aruba Drive per account, permessi, versioning, recupero file e protezione cancellazioni | Santos | Decisione uso archivio condiviso | TO_VALIDATE |
+| P0 | Definizione backup secondario oltre cloud sync | Santos | Regola backup minimo | TO_VALIDATE |
+| P0 | Attivazione registri Google Sheets separati | Santos | Registro operativo/commerciale + registro economico/cassa | CONFIRMED |
+| P0 | Costruzione cash flow 90 giorni | Santos con supporto AI | Incasso lordo, costi, investimenti, fondo, cassa netta | TO_VALIDATE |
+| P0 | Workflow cliente dalla richiesta alla consegna | Santos | Richiesta, preventivo, booking, pagamento, file, follow-up | PROPOSED |
 
-## Fase 2 - Raccolta informazioni
+## P0 apertura minima vendibile - target 1 agosto 2026
 
-| Priorita | Attivita | Owner | Output | Scadenza consigliata |
-|---|---|---|---|---|
-| P0 | Intervista Santos | Santos | `organization/interviews/santos-interview.md` compilato | Entro 7 giorni |
-| P0 | Intervista Flavio | Santos/Flavio | `organization/interviews/flavio-interview.md` compilato | Entro 7 giorni |
-| P0 | Intervista Gianchy | Santos | `organization/interviews/gianchy-interview.md` compilato | Entro 14 giorni |
-| P0 | Intervista Rigbo | Santos | `organization/interviews/rigbo-interview.md` compilato | Entro 14 giorni |
-| P0 | Intervista Ivory | Santos | `organization/interviews/ivory-interview.md` compilato | Entro 14 giorni |
-| P0 | Intervista Spleen | Santos | `organization/interviews/spleen-interview.md` compilato | Entro 14 giorni |
-
-## Fase 3 - Assegnazione ruoli
-
-| Priorita | Attivita | Owner | Output | Dipendenze |
-|---|---|---|---|---|
-| P0 | Compilazione matrice competenze | Santos/Flavio | `organization/team-capability-matrix.md` aggiornato | Interviste completate |
-| P0 | Valutazione disponibilita | Santos/Flavio | Carico settimanale realistico | Interviste completate |
-| P0 | Proposta owner P0 | Santos/Flavio | RACI aggiornato | Matrice competenze |
-| P0 | Approvazione owner provvisori | Santos/Flavio | Decisione registrata | Criteri ruolo |
-| P1 | Aggiornamento RACI | Operations owner da definire | Responsabilita P0 con stati coerenti | Approvazione |
-
-## Fase 4 - Attivazione processi P0
-
-| Priorita | Processo | Output minimo | KPI |
-|---|---|---|---|
-| P0 | Booking e CRM | Registro lead/sessioni aggiornato | Lead aggiornati, conversione |
-| P0 | Studio operations | Checklist apertura/chiusura e sessione | Sessioni senza anomalie |
-| P0 | Catalogo | Catalog master con campi obbligatori | Brani catalogati correttamente |
-| P0 | Release management | Timeline release applicata | Puntualita release |
-| P0 | Controllo incassi | Registro pagamenti e crediti | Incassi tracciati |
-| P0 | Gestione attivita | Task board e briefing settimanale | Task chiusi entro scadenza |
-
-## Fase 5 - Scelta strumenti
-
-| Priorita | Attivita | Criterio |
+| Requisito | Stato | Nota |
 |---|---|---|
-| P0 | Selezione stack minimo | Semplice, economico, usabile da non tecnici |
-| P0 | Configurazione | Permessi minimi e cartelle chiare |
-| P1 | Migrazione registri | Solo dati necessari e verificati |
-| P1 | Formazione team | Checklist e procedure brevi |
+| Main room funzionante | TO_VALIDATE | Necessaria per vendere. |
+| Booth e regia utilizzabili per i servizi offerti | TO_VALIDATE | Se non pronti, limitare servizi o soft opening. |
+| Impianto audio e registrazione testati | TO_VALIDATE | Test prima di clienti paganti. |
+| Sicurezza e accessi gestibili | TO_VALIDATE | Nessun accesso non controllato. |
+| Ordine e pulizia | TO_VALIDATE | Esperienza cliente accettabile. |
+| Materiale foto/video sufficiente | TO_VALIDATE | Necessario per acquisizione clienti. |
+| Procedura booking e incasso attiva | TO_VALIDATE | Registro e pagamento prima consegna file. |
 
-## Fase 6 - Automazioni
+Se un requisito tecnico o di sicurezza critico non e pronto, l'apertura va rinviata o limitata a soft opening.
+
+## P0 primi 30 giorni di vendita
+
+| Area | Obiettivo | KPI |
+|---|---|---|
+| Sessioni | 5 sessioni/settimana iniziali | Numero sessioni |
+| Sessioni sfidanti | 8 sessioni/settimana | Numero sessioni |
+| Piena capacita | 10 sessioni/settimana | Capacita massima, non obiettivo minimo |
+| Incasso settimanale | 500 euro | Puo arrivare da registrazioni, mix/master, produzioni e combinati |
+| Contenuti | 7 vertical originali/settimana | Originali prodotti, pubblicati, adattamenti, performance |
+| Ads | 100-200 euro in tranche settimanali | Budget, lead, conversioni |
+| Report | Settimanale operativo/economico | Incassi, spese, fondo, lavori chiusi/da incassare |
+
+## Fattibilita economica 90 giorni
+
+| Obiettivo dichiarato | Classificazione | Scenario necessario | Nota |
+|---|---|---|---|
+| 3.000 euro di cassa finale disponibile | STRETCH | Circa 511-534 euro/settimana senza acquisti significativi di attrezzatura. | Il target attuale di 500 euro/settimana non basta come forecast automatico. |
+| 5.000 euro di cassa finale disponibile | NOT_CURRENTLY_SUPPORTED | Circa 667-689 euro/settimana senza includere 3.000 euro di nuovi acquisti. | Resta aspirazione o scenario commerciale finche Santos non decide un target superiore. |
+
+## P0 interviste e delega
+
+| Priorita | Attivita | Owner | Output | Scadenza |
+|---|---|---|---|---|
+| P0 | Intervista Flavio | Santos/Flavio | Disponibilita e ruolo CRM/booking/report | Entro 7 giorni |
+| P0 | Intervista Gianchy | Santos/Gianchy | Ruolo studio, file, backup, contenuti | Entro 14 giorni |
+| P0 | Intervista Spleen | Santos/Spleen | Ruolo format, pubblicazione, contenuti | Entro 14 giorni |
+| P0 | Intervista Ivory | Santos/Ivory | Percorso artista/collaboratore | Entro 14 giorni |
+| P0 | Intervista Rigbo | Santos/Rigbo | Percorso artista/collaboratore | Entro 14 giorni |
+
+## Vincolo di capacita
+
+`P0`: se lo studio raggiunge 8-10 sessioni settimanali, Santos non puo continuare a gestire anche booking, CRM, backup, contenuti, catalogo e amministrazione.
+
+Delegare progressivamente:
+1. booking e CRM;
+2. conferme e reminder;
+3. backup e archivio;
+4. contenuti;
+5. catalogo e metadata;
+6. reportistica.
+
+## Fase 90 giorni
+
+| Area | Output |
+|---|---|
+| Pricing | Dopo 90 giorni creare listino pubblico e listino interno con margine di trattativa. |
+| Cash flow | Verificare cassa disponibile finale minima 3.000 euro `STRETCH` e desiderata 5.000 euro `NOT_CURRENTLY_SUPPORTED`. |
+| Fondo cassa | Revisionare regola 25% dopo il primo mese e poi nel controllo mensile. |
+| Compensi | Prima di 10.000 euro fondo cassa: nessun fisso, solo occasionali caso per caso. |
+| Attrezzatura | Piano acquisti graduale sui 3.000 euro stimati. |
+| Processi | Stabilizzare workflow cliente, archivio, registri, contenuti e report. |
+
+## Automazioni
 
 | Priorita | Automazione | Quando attivarla |
 |---|---|---|
-| P1 | Promemoria sessioni | Dopo 2-4 settimane di booking manuale stabile |
-| P1 | Raccolta dati lead | Dopo definizione campi CRM |
-| P2 | Aggiornamenti task | Dopo uso reale task board |
-| P2 | Report | Dopo dati affidabili |
-| P2 | Notifiche e controlli | Dopo owner e regole confermati |
-
-## Vincolo economico
-La sequenza deve restare sostenibile per una realta indipendente: prima processi manuali chiari, poi strumenti, poi automazioni.
+| P1 | Reminder sessioni | Dopo 2-4 settimane di booking manuale stabile. |
+| P1 | Raccolta dati lead | Dopo definizione campi CRM. |
+| P2 | Report automatici | Dopo dati manuali affidabili. |
+| P2 | Task ricorrenti | Dopo owner e regole confermati. |

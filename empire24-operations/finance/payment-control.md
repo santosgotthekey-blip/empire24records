@@ -1,23 +1,48 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Payment control
 
 ## Scopo
-Controllo di gestione interno. Non sostituisce contabilita fiscale ufficiale.
 
-## Separare sempre
-- Studio Ponte San Giovanni.
-- Label.
-- Santos producer.
-- Santos artista.
-- Santos DJ.
-- Singoli progetti artistici.
-- Contenuti e marketing.
-- Format audiovisivi futuri.
+Controllo interno di incassi, crediti, consegne e cassa. Non sostituisce contabilita fiscale ufficiale.
 
-## Campi minimi
-Ricavi, costi fissi, costi variabili, crediti, debiti, incassi, pagamenti, ore, margine, budget, rimborsi, anticipi, recupero costi, investimenti.
+## Regole confermate
+
+`CONFIRMED`: il pagamento e richiesto a fine sessione e prima della consegna dei file.
+
+`CONFIRMED`: il contante e il metodo iniziale previsto.
+
+`CONFIRMED`: ogni incasso deve essere registrato.
+
+`EXTERNAL_REQUIRED`: gestione fiscale e documentazione seguono le indicazioni del commercialista. Non creare procedure fiscali definitive senza validazione professionale.
+
+## Registro economico e cassa
+
+Il registro economico deve essere separato dal registro operativo/commerciale, anche se entrambi sono in Google Sheets.
+
+Campi minimi:
+- data;
+- cliente/artista;
+- servizio;
+- importo proposto;
+- importo accettato;
+- metodo pagamento;
+- stato pagato/non pagato;
+- file consegnati si/no;
+- quota teorica fondo 25%;
+- eventuale utilizzo fondo;
+- saldo fondo;
+- note;
+- riferimento fiscale futuro.
+
+## Controlli
+
+- Santos e owner iniziale del registro economico.
+- Flavio puo intervenire in urgenza.
+- Il supporto AI puo aiutare a ordinare e analizzare, ma non sostituisce verifica manuale dei dati.
+- Report settimanale: incassi, spese, fondo, lavori chiusi, lavori da incassare.
+- Controllo mensile: prezzi, sconti, spese, compensi occasionali, priorita mese successivo.

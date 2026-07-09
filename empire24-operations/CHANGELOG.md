@@ -1,10 +1,23 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Changelog
+
+## 2026-07-11 - Intervista Santos e correzioni operative
+- Compilata `organization/interviews/santos-interview.md` con i dati confermati da Santos.
+- Aggiornati capacity plan e opening plan: 10 sessioni/settimana e piena capacita, non obiettivo minimo; target apertura minima vendibile 1 agosto 2026 a rischio.
+- Aggiornati obiettivi sessioni: 5 sessioni/settimana iniziali, 8 sfidanti, 10 piena capacita.
+- Aggiornati obiettivi economici: 3.000-5.000 euro come cassa disponibile finale a 90 giorni, separata da incasso lordo, costi, investimenti e fondo.
+- Registrata regola fondo cassa 25% come accantonamento gestionale revisionabile, con utilizzi possibili se approvati.
+- Aggiornati Google Sheets e registri: operativo/commerciale separato da economico/cassa.
+- Aggiornati archivio e catalogo: Aruba Drive candidato P0, non approvato definitivamente; priorita ai progetti attivi entro 14 giorni.
+- Aggiornata strategia contenuti: 7 short/settimana come contenuti verticali originali, con Instagram/TikTok/YouTube Shorts prioritari.
+- Aggiornato pricing: registrazione 2h 50 euro, mix/master 50-100 euro, produzione custom da 100 euro; test prezzi per 90 giorni.
+- Aggiornate matrici team e responsabilita mantenendo Flavio, Gianchy, Spleen, Ivory e Rigbo come `FOUNDER_OBSERVATION` o `TO_VALIDATE`.
+- Aggiornate domande aperte, assunzioni, decision log, roadmap, founder profile, delegation strategy e decision rights.
 
 ## 2026-07-10 - Prima iterazione operativa
 - Creata struttura `empire24-operations/`.

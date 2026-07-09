@@ -1,7 +1,7 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Report sintetico prima esecuzione
@@ -64,10 +64,13 @@ Booking, accesso studio, session workflow, backup, incasso, catalogo, release ch
 | Assegnazione e monitoraggio task | Evitare che tutto torni a Santos | Operations owner `TO_VALIDATE` | Flavio `TO_VALIDATE` | Task e priorita | Task assegnato e seguito | Owner, scadenza, stato, blocchi | Task board | Task chiusi | Responsabilita vaghe | Da attivare |
 
 ## Strumenti consigliati provvisoriamente
-Stack minimo: Google Drive/Sheets, Trello o Notion, calendario condiviso, WhatsApp Business, registri CSV. Automazioni solo dopo 2-4 settimane di uso manuale.
+Stack minimo aggiornato: Google Sheets per registri operativi/economici, Aruba Drive candidato per archivio file dopo verifica permessi e backup secondario, Trello o Notion solo se serve task board, calendario condiviso, WhatsApp Business. Automazioni solo dopo 2-4 settimane di uso manuale stabile.
 
 ## Informazioni mancanti
-Disponibilita persone, competenze confermate, soglie decisionali, inventario attrezzatura, distributore, contratti/split, costi fissi, regole fiscali.
+Disponibilita persone validate direttamente, competenze confermate, inventario attrezzatura prioritario, verifica Aruba Drive, backup secondario, modello cash flow 90 giorni, regole fiscali da commercialista.
+
+## Fattibilita economica aggiornata
+Il target di 500 euro/settimana e un obiettivo commerciale iniziale, non una previsione sufficiente per garantire 3.000-5.000 euro di cassa finale entro 90 giorni. La cassa finale minima da 3.000 euro e classificata `STRETCH`; la cassa finale desiderata da 5.000 euro e classificata `NOT_CURRENTLY_SUPPORTED` finche non viene definito uno scenario commerciale piu alto.
 
 ## Decisioni richieste a Santos e Flavio
 1. Soglie economiche e decision rights.

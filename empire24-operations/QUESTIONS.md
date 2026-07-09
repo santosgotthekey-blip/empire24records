@@ -1,35 +1,39 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Domande aperte operative
 
-Le domande generiche sono state rimosse. Restano solo domande che sbloccano una decisione concreta.
+Restano solo domande che sbloccano decisioni concrete. Le risposte di Santos sono state integrate dove confermate.
 
 | Area | Priorita | Domanda | Chi deve rispondere | Decisione bloccata | Scadenza consigliata |
 |---|---|---|---|---|---|
-| Struttura societaria | P0 | Quali decisioni economiche devono essere approvate insieme da Santos e Flavio? | Santos, Flavio | Decision rights e soglie di spesa | Entro 7 giorni |
-| Struttura societaria | P0 | Flavio puo approvare spese operative ricorrenti? Se si, fino a quale importo? | Santos, Flavio | Autonomia amministrativa e acquisti | Entro 7 giorni |
-| Struttura societaria | P1 | Quali responsabilita restano sempre societarie e non delegabili? | Santos, Flavio | Confini fra soci, team e collaboratori | Entro 14 giorni |
-| Disponibilita persone | P0 | Quante ore settimanali reali puo dedicare ogni persona chiave nei prossimi 3 mesi? | Tutti | Assegnazione ruoli P0 | Durante interviste |
-| Disponibilita persone | P0 | Chi puo essere presente fisicamente nello studio e in quali giorni/orari? | Tutti | Accessi studio, booking e sessioni | Durante interviste |
-| Competenze | P0 | Chi e autonomo oggi su registrazione, salvataggio file, backup e gestione sessione? | Santos, Gianchy, Spleen, altri da intervistare | Owner recording e backup | Durante interviste |
-| Competenze | P0 | Chi sa usare strumenti condivisi come calendario, fogli, Drive, CRM o task board? | Tutti | Scelta stack minimo e formazione | Durante interviste |
-| Compensi | P0 | Le collaborazioni operative iniziali saranno gratuite, retribuite, miste, a sessione o a risultato? | Santos, Flavio, ogni persona | Sostenibilita dei ruoli | Entro 21 giorni |
-| Compensi | P1 | Quali spese vive possono essere rimborsate e con quale procedura? | Santos, Flavio | Rimborso spese e controllo costi | Entro 30 giorni |
-| Studio | P0 | Qual e la data realistica di apertura operativa dello studio? | Santos, Flavio | Avvio booking e comunicazione clienti | Entro 7 giorni |
-| Studio | P0 | Quali persone possono ricevere accesso fisico allo studio in prova? | Santos, Flavio | Registro accessi e SOP uso senza Santos | Entro 14 giorni |
-| Studio | P0 | Qual e l'inventario minimo di attrezzatura con stato, valore e responsabile? | Santos, supporto tecnico | Controllo attrezzatura e responsabilita danni | Entro 30 giorni |
-| Catalogo | P0 | Dove sono oggi master, stems, artwork, documenti e metadata dei brani esistenti? | Santos | Creazione catalogo master reale | Entro 14 giorni |
-| Catalogo | P0 | Esistono split sheet o accordi gia firmati? | Santos, artisti coinvolti | Release pipeline e royalty | Entro 21 giorni |
-| Release | P0 | Qual e il distributore attuale o previsto? | Santos | Upload, ISRC, UPC e permessi | Entro 14 giorni |
-| Release | P0 | Quali release sono previste nei prossimi 90 giorni? | Santos | Calendario release e priorita contenuti | Entro 14 giorni |
-| Commerciale | P0 | Quale canale deve essere fonte unica iniziale per lead e richieste: foglio, Notion, Airtable o altro? | Santos, Flavio | CRM minimo | Entro 7 giorni |
-| Commerciale | P0 | Quali regole di anticipo, saldo, cancellazione e no-show devono essere applicate? | Santos, Flavio | Booking e incasso | Entro 14 giorni |
-| Finanza | P0 | Quali sono i costi fissi mensili dello studio? | Santos, Flavio | Break-even e prezzi sostenibili | Entro 21 giorni |
-| Finanza | P0 | Come devono essere tracciati incassi, crediti e pagamenti in attesa della contabilita ufficiale? | Santos, Flavio | Controllo economico interno | Entro 14 giorni |
-| Strumenti | P0 | Quale stack minimo viene adottato per 30 giorni? | Santos, Flavio | Formazione e migrazione registri | Entro 7 giorni |
-| Sicurezza e accessi | P0 | Dove saranno conservate password, contratti, documenti fiscali e dati personali? | Santos, Flavio | Permessi e sicurezza dati | Entro 14 giorni |
-| Sicurezza e accessi | P0 | Chi puo vedere dati finanziari, contrattuali e personali? | Santos, Flavio | Matrice permessi | Entro 14 giorni |
+| Team | P0 | Quante ore reali puo dedicare Flavio nei prossimi 90 giorni e in quali fasce? | Flavio | Owner o backup CRM/booking/report | Intervista Flavio |
+| Team | P0 | Gianchy conferma disponibilita, autonomia e responsabilita su studio/file/backup/contenuti? | Gianchy | Delega operativa studio e archivio | Intervista Gianchy |
+| Team | P0 | Spleen conferma interesse e capacita su format, editing, pubblicazione e contenuti? | Spleen | Ruolo content contributor o format owner | Intervista Spleen |
+| Team | P1 | Ivory e Rigbo vogliono ruoli operativi o solo percorso artistico con contributi occasionali? | Ivory, Rigbo | Ruoli jolly, contenuti, community | Interviste Ivory/Rigbo |
+| Studio | P0 | Il minimo vendibile del 1 agosto 2026 soddisfa tutti i requisiti tecnici e di sicurezza? | Santos, supporto tecnico se serve | Apertura o soft opening | Entro 1 agosto 2026 |
+| Studio | P0 | Booth e regia sono utilizzabili per i servizi offerti nella fase iniziale? | Santos | Quali servizi vendere subito | Prima di vendere sessioni |
+| Studio | P0 | Quale attrezzatura nuova da 3.000 euro ha priorita e in quale ordine di acquisto? | Santos, Flavio | Piano investimenti e cash flow | Entro 30 giorni |
+| Archivio | P0 | Aruba Drive supporta account individuali, permessi, versionamento e recupero file? | Santos | Adozione archivio operativo condiviso | Entro 14 giorni |
+| Archivio | P0 | Qual e il backup secondario oltre alla sincronizzazione cloud? | Santos | Protezione da perdita/cancellazione file | Entro 14 giorni |
+| Catalogo | P0 | Quali progetti attivi, brani in uscita e lavori clienti non consegnati vanno ordinati per primi? | Santos | Priorita upload/backup entro 14 giorni | Subito |
+| CRM | P0 | Quali colonne definitive usare nei due registri Google Sheets? | Santos, Flavio | Registro operativo/commerciale e registro economico/cassa | Entro 7 giorni |
+| Finanza | P0 | Quale modello cash flow mostra incasso lordo, costi, investimenti, fondo e cassa netta finale? | Santos, con supporto AI | Verifica obiettivo 3.000-5.000 euro finali | Entro 7 giorni |
+| Finanza | P0 | Quale target settimanale adottare ufficialmente per sostenere l'obiettivo di 3.000 euro di cassa finale? | Santos, Flavio | Revisione target commerciale oltre 500 euro/settimana | Entro 7 giorni |
+| Finanza | P0 | Quali acquisti di attrezzatura devono avvenire entro i primi 90 giorni e quali possono slittare? | Santos, Flavio | Protezione cassa finale e piano investimenti | Entro 14 giorni |
+| Finanza | P1 | Il target desiderato di 5.000 euro deve restare aspirazionale o diventare scenario commerciale con target settimanale dedicato? | Santos, Flavio | Forecast commerciale e aspettative team | Entro 30 giorni |
+| Finanza | P0 | Quando e come usare il fondo cassa per emergenze o spese approvate? | Santos, Flavio | Regola utilizzi fondo | Entro 30 giorni |
+| Fiscalita | P0 | Quali documenti fiscali e procedure di incasso richiede il commercialista? | Commercialista | Procedura fiscale reale | Prima di formalizzare procedure |
+| Marketing | P0 | Quali contenuti organici meritano ads settimanali da 25-50 euro? | Santos, Flavio | Allocazione budget 100-200 euro | Ogni settimana |
+| Marketing | P1 | Quando attivare Twitch e Kick senza indebolire gli short-form? | Santos, Spleen da validare | Canali secondari live | Dopo stabilizzazione short |
+| Pricing | P1 | Dopo 90 giorni, quali prezzi entrano nel listino pubblico e quali nel listino interno? | Santos, Flavio | Listino stabile e margini di trattativa | Dopo 90 giorni |
+
+## Domande risolte
+
+- Costi completamento studi: i 2.000 euro sono gli stessi gia registrati come una tantum apertura, non un costo aggiuntivo.
+- Rate/debiti: nessuna rata e nessun debito attivo.
+- Target sessioni: 5 sessioni/settimana iniziale, 8 sfidante, 10 piena capacita.
+- Obiettivo economico: 3.000-5.000 euro sono cassa disponibile finale, non incasso lordo.

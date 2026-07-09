@@ -3,8 +3,10 @@ from pathlib import Path
 import csv
 
 BASE = Path(__file__).resolve().parents[1]
-TODAY = "2026-07-10"
+TODAY = "2026-07-11"
 
+# Il generatore non e una fonte canonica e puo sovrascrivere contenuti manuali.
+# Usare esclusivamente dopo backup o commit e revisione del diff.
 
 def write(rel, content):
     path = BASE / rel
@@ -258,7 +260,7 @@ Questa versione crea il sistema minimo funzionante: contesto, strategia, organiz
 | ID | Assunzione | Motivo | Rischio | Come validarla |
 |---|---|---|---|---|
 | ASM-001 | Il team iniziale opera con disponibilita parziali e non full-time. | Ricavi iniziali limitati e realta indipendente. | Sovraccarico o aspettative irrealistiche. | Interviste individuali e calendario ore. |
-| ASM-002 | Google Drive o equivalente e il luogo provvisorio per file audio, artwork e documenti protetti. | Economico, semplice, multiutente. | Permessi mal configurati. | Definire cartelle e ruoli. |
+| ASM-002 | Aruba Drive e candidato come archivio operativo P0, non ancora approvato definitivamente. | Santos ha spazio disponibile e necessita archivio centralizzato. | Permessi, versionamento, recupero file o backup secondario non adeguati. | Verificare account individuali, cartelle, recupero file, versionamento e backup secondario. |
 | ASM-003 | Il CRM minimo puo partire con foglio di calcolo o Notion/Airtable prima di software custom. | Riduce costi e tempi. | Dati non aggiornati se manca owner. | Revisione settimanale CRM. |
 | ASM-004 | Flavio puo essere candidato a responsabilita operative o di controllo, ma non definitive. | Socio operativo confermato. | Ruolo sovrastimato o confini poco chiari. | Colloquio con Santos e Flavio. |
 | ASM-005 | Gianchy puo essere candidato a sessioni, accoglienza, CRM o contenuti. | Persona chiave da mappare. | Accessi e responsabilita prematuri. | Prova di 30 giorni con checklist. |
@@ -476,9 +478,9 @@ Contratti, split, master ownership, calendario release, priorita artistiche e as
 ## Prezzi indicativi da non modificare arbitrariamente
 | Servizio | Prezzo indicativo |
 |---|---:|
-| Registrazione | circa 30 euro |
-| Mix e master | circa 40 euro |
-| Produzione completa con mix e master | circa 100 euro |
+| Registrazione | 50 euro per 2h |
+| Mix/master | 50-100 euro |
+| Produzione custom | da 100 euro |
 | DJ set Santos | circa 100 euro a serata |
 
 ## Analisi necessaria
@@ -1380,9 +1382,9 @@ ID, nome, contatto, canale, interesse, budget, stato, prossima azione, owner, da
 # Pricing model
 
 ## Prezzi indicativi attuali
-- Registrazione: circa 30 euro.
-- Mix e master: circa 40 euro.
-- Produzione completa con mix e master: circa 100 euro.
+- Registrazione: 50 euro per 2h.
+- Mix/master: 50-100 euro.
+- Produzione custom: da 100 euro.
 - DJ set Santos: circa 100 euro.
 
 ## Formula controllo
@@ -1721,7 +1723,7 @@ Prezzi verificati da pagine ufficiali il {TODAY}; possono cambiare e vanno ricon
 | App custom | Costo sviluppo + manutenzione | Alta | Lenta | Alta | Su misura | Su misura | Ottimo | Alta | Basso se ben fatta | Bassa ora | Rimandare finche processi non sono validati |
 
 ## Stack minimo economico consigliato
-Google Drive/Sheets + Trello o Notion free/low cost + WhatsApp Business + calendario condiviso.
+Google Sheets per registri, Aruba Drive candidato per archivio dopo verifica permessi/recupero/versioning/backup secondario, Trello o Notion free/low cost solo se serve task board, WhatsApp Business e calendario condiviso.
 
 ## Stack intermedio
 Google Workspace + Notion + Airtable o ClickUp + Make/n8n per automazioni leggere.
@@ -1976,7 +1978,7 @@ Responsabile legale/fiscale esterno, tecnico audio backup, editor video, content
 Booking, accesso studio, session workflow, backup, incasso, catalogo, release checklist, controllo economico.
 
 ## Strumenti consigliati provvisoriamente
-Stack minimo: Google Drive/Sheets, Trello o Notion, calendario condiviso, WhatsApp Business, registri CSV. Automazioni solo dopo 2-4 settimane di uso manuale.
+Stack minimo: Google Sheets per registri operativi/economici, Aruba Drive candidato per archivio dopo verifica permessi e backup secondario, Trello o Notion solo se serve task board, calendario condiviso, WhatsApp Business. Automazioni solo dopo 2-4 settimane di uso manuale.
 
 ## Informazioni mancanti
 Disponibilita persone, competenze confermate, soglie decisionali, inventario attrezzatura, distributore, contratti/split, costi fissi, regole fiscali.

@@ -1,54 +1,46 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Team capability matrix
 
-Questa matrice va compilata dopo le interviste. Non inventare punteggi: lasciare `TO_VALIDATE` finche il dato non e stato raccolto.
+Questa matrice distingue dati confermati da Santos, osservazioni del founder e dati da validare con interviste dirette. Non trasformare osservazioni su Flavio, Gianchy, Rigbo, Ivory o Spleen in responsabilita confermate prima delle interviste individuali.
 
-## Istruzioni aggiornamento
-1. Compilare l'intervista della persona.
-2. Riportare solo competenze dichiarate o osservate.
-3. Assegnare punteggi 1-5 solo se ci sono evidenze.
-4. Indicare formazione necessaria.
-5. Proporre responsabilita solo se disponibilita e affidabilita sono sufficienti.
-6. Aggiornare `organization/responsibility-matrix.md` dopo approvazione Santos/Flavio.
+## Regole
 
-| Persona | Competenza/area | Interesse | Disponibilita | Autonomia | Formazione necessaria | Possibile responsabilita | Stato validazione |
+1. Santos puo essere segnato `CONFIRMED` solo per cio che ha confermato su se stesso e sulle decisioni che mantiene.
+2. Le valutazioni di altri membri restano `FOUNDER_OBSERVATION`.
+3. Disponibilita, autonomia e affidabilita numeriche di altri membri non sono valutazioni formali.
+4. Le possibili responsabilita restano da validare tramite intervista diretta.
+5. Ogni owner stabile richiede intervista, prova operativa e approvazione Santos/Flavio se impatta budget, accessi o responsabilita societarie.
+
+## Matrice sintetica
+
+| Persona | Area | Disponibilita | Autonomia | Affidabilita | Possibile contributo | Stato validazione | Nota validazione |
 |---|---|---:|---:|---:|---|---|---|
-| Santos | Direzione strategica | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Nessuna per ruolo confermato | Direzione strategica | CONFIRMED |
-| Santos | Produzione/recording/mix | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Nessuna per competenze note | Produzione e qualita | CONFIRMED |
-| Santos | Gestione operativa quotidiana | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Delega e controllo | Da ridurre progressivamente | TO_VALIDATE |
-| Flavio | Responsabilita societarie | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Decision rights | Co-decisione operativa/economica | CONFIRMED come socio, dettagli TO_VALIDATE |
-| Flavio | Amministrazione/controllo | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Controllo gestione e registri | Admin/finance support | TO_VALIDATE |
-| Gianchy | Gestione studio | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | SOP studio | Studio operations | TO_VALIDATE |
-| Gianchy | Booking/customer care | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | CRM e script | Booking/CRM owner | TO_VALIDATE |
-| Rigbo | A&R/scouting/community | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Confini ruolo artista/operativo | Community o scouting leggero | TO_VALIDATE |
-| Rigbo | Contenuti/social | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Calendario contenuti | Contributor contenuti | TO_VALIDATE |
-| Ivory | Contenuti/social | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Processo campagne | Contributor contenuti | TO_VALIDATE |
-| Ivory | Direzione creativa supporto | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Confini approvazione | Supporto campagne | TO_VALIDATE |
-| Spleen | Recording/produzione | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | SOP sessione e backup | Supporto tecnico o creativo | TO_VALIDATE |
-| Spleen | Manutenzione tecnica | TO_VALIDATE | TO_VALIDATE | TO_VALIDATE | Registro attrezzatura | Controllo gear | TO_VALIDATE |
+| Santos | Strategia, direzione artistica, decisioni, produzione, recording, mix/master critici | circa 33h/settimana sostenibili totali | Confermata da intervista Santos | Confermata da intervista Santos | Owner delle decisioni chiave e qualita finale | CONFIRMED | Dati raccolti direttamente da Santos |
+| Santos | Booking, CRM, backup, contenuti, catalogo, amministrazione | Dentro le 33h, ma da ridurre | Confermata da intervista Santos | Confermata da intervista Santos | Owner iniziale temporaneo finche non delegato | CONFIRMED | Confermato solo come stato iniziale Santos, da ridurre P0 |
+| Flavio | CRM, booking, preventivi, reminder, Google Sheets, report settimanale | 5-10h/settimana osservate da Santos | 5/5 osservata da Santos | 4/5 osservata da Santos | Supporto amministrativo/operativo, possibile backup stabile | FOUNDER_OBSERVATION | Validazione richiesta tramite intervista diretta |
+| Gianchy | File clienti, backup, metadata, DistroKid, contenuti, ordine studio, apertura/chiusura, controllo attrezzatura | 25h/settimana presunte, da verificare | 3/5 osservata da Santos | 4/5 osservata da Santos | Supporto tecnico/studio e contenuti | FOUNDER_OBSERVATION | Validazione richiesta tramite intervista diretta |
+| Spleen | Ideazione format, pubblicazione, contenuti, possibile supporto tecnico/artistico | Da verificare | 4/5 osservata da Santos | 3/5 osservata da Santos | Format, pubblicazione, contenuti con visione artistica | FOUNDER_OBSERVATION | Validazione richiesta tramite intervista diretta |
+| Ivory | Contenuti artistici, presenza creativa, percorso artista/collaboratore | Da verificare | 2/5 osservata da Santos | 3/5 osservata da Santos | Contributor contenuti e percorso artistico | FOUNDER_OBSERVATION | Validazione richiesta tramite intervista diretta |
+| Rigbo | Contenuti artistici, presenza creativa, percorso artista/collaboratore | Da verificare | 2/5 osservata da Santos | 3/5 osservata da Santos | Contributor contenuti e percorso artistico | FOUNDER_OBSERVATION | Validazione richiesta tramite intervista diretta |
 
-## Aree da valutare per ogni persona
+## Aree da validare in intervista
 
-| Area | Note compilazione |
-|---|---|
-| Gestione studio | Apertura, chiusura, sala pronta, registro accessi |
-| Registrazione | DAW, microfoni, sessione cliente |
-| Produzione musicale | Beat, arrangement, direzione musicale |
-| Mix/master | Editing, mix, master, revisioni |
-| Catalogo | File, metadata, asset, stati |
-| Release management | Timeline, distributor, checklist |
-| Contenuti | Ripresa, editing, pubblicazione |
-| Social media | Canali, copy, community |
-| Commerciale | Lead, follow-up, preventivi |
-| Customer care | Risposte, conferme, gestione problemi |
-| Amministrazione | Incassi, costi, documenti |
-| Organizzazione | Task, meeting, scadenze |
-| A&R/scouting | Ricerca artisti, ascolti, network |
-| Artist development | Feedback, obiettivi, percorso artistico |
-| Eventi e community | Listening session, iniziative locali |
-| Manutenzione tecnica | Gear, guasti, fornitori, inventario |
+| Area | Dati da raccogliere | Persone |
+|---|---|---|
+| Booking e CRM | Ore reali, uso fogli/calendario, tempi risposta, capacita follow-up | Flavio, Gianchy |
+| Studio operations | Apertura/chiusura, sala pronta, responsabilita accessi, controllo attrezzatura | Gianchy, Spleen, Flavio |
+| Backup e archivio | Uso Aruba Drive, naming file, recupero file, disciplina cartelle | Santos, Gianchy, Flavio |
+| Catalogo e release | Metadata, DistroKid, split, checklist release | Gianchy, Spleen, Flavio |
+| Contenuti short-form | Ideazione, ripresa, editing, pubblicazione, QC, costanza | Spleen, Gianchy, Ivory, Rigbo |
+| Amministrazione e cassa | Accuratezza registri, rendicontazione, privacy dati economici | Santos, Flavio |
+
+## Vincolo di capacita
+
+`CONFIRMED`: se lo studio arriva a 8-10 sessioni settimanali, le funzioni booking, CRM, backup, contenuti, catalogo e amministrazione non possono restare tutte su Santos.
+
+`TO_VALIDATE`: la matrice va aggiornata dopo le interviste dirette per trasformare alcune aree in owner provvisori.

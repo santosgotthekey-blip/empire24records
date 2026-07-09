@@ -1,24 +1,55 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Channel strategy
 
-## Obiettivo
-Usare contenuti per vendere lo studio, sostenere release, mostrare competenza e costruire community.
+## Acquisizione primi 30 giorni
 
-## Processo
-1. Brief.
-2. Ripresa o raccolta asset.
-3. Editing.
-4. Approvazione.
-5. Pubblicazione.
-6. Misurazione.
+`CONFIRMED`: usare tutti i canali disponibili, con priorita ai contenuti social.
 
-## KPI
-Contenuti pubblicati, richieste generate, conversioni, costanza, costo per contenuto, contenuti riutilizzabili.
+Canali di supporto:
+- Instagram/WhatsApp;
+- passaparola diretto;
+- contatti artisti gia conosciuti;
+- contenuti social;
+- ads leggere.
 
-## Nota
-Like e vanity metrics non sostituiscono lead, clienti, release puntuali o ricavi.
+## Priorita piattaforme
+
+| Canale | Priorita | Uso |
+|---|---|---|
+| Instagram | P0 | Short/Reel, DM, prova sociale, acquisizione locale. |
+| TikTok | P0 | Short-form, reach organica, format. |
+| YouTube Shorts | P0 | Short-form riutilizzabile, archivio contenuti. |
+| Twitch | P2 | Live stream dopo stabilizzazione short-form. |
+| Kick | P2 | Live stream dopo stabilizzazione short-form. |
+
+## Ads
+
+`CONFIRMED`: promozione organica prima, ads come supporto.
+
+`CONFIRMED`: budget primi 30 giorni 100-200 euro.
+
+`CONFIRMED`: spesa a tranche settimanali piccole.
+
+`CONFIRMED`: approvazione Santos + Flavio.
+
+`CONFIRMED`: target geografico Perugia/Ponte San Giovanni e dintorni.
+
+Sponsorizzare preferibilmente contenuti organici che mostrano performance o chiarezza commerciale.
+
+## Offerta
+
+`CONFIRMED`: primi 90 giorni senza offerta unica rigida. Adattare offerta alla richiesta cliente per leggere il mercato.
+
+Tracciare sempre:
+- servizio richiesto;
+- prezzo proposto;
+- prezzo accettato;
+- sconto e motivo;
+- tempo stimato;
+- tempo reale;
+- cliente nuovo/ritorno.

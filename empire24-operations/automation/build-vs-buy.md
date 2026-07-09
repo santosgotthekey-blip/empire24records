@@ -1,7 +1,7 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Build vs buy
@@ -25,7 +25,7 @@ Prezzi verificati da pagine ufficiali il 2026-07-10; possono cambiare e vanno ri
 | App custom | Costo sviluppo + manutenzione | Alta | Lenta | Alta | Su misura | Su misura | Ottimo | Alta | Basso se ben fatta | Bassa ora | Rimandare finche processi non sono validati |
 
 ## Stack minimo economico consigliato
-Google Drive/Sheets + Trello o Notion free/low cost + WhatsApp Business + calendario condiviso.
+Google Sheets per registri, Aruba Drive candidato per archivio dopo verifica permessi/recupero/versioning/backup secondario, Trello o Notion free/low cost solo se serve task board, WhatsApp Business e calendario condiviso.
 
 ## Stack intermedio
 Google Workspace + Notion + Airtable o ClickUp + Make/n8n per automazioni leggere.

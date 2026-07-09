@@ -1,7 +1,7 @@
 ---
 owner: Santos
 status: bozza-operativa
-ultima_revisione: 2026-07-10
+ultima_revisione: 2026-07-11
 ---
 
 # Matrice responsabilita
@@ -9,40 +9,43 @@ ultima_revisione: 2026-07-10
 Legenda RACI: R esegue, A approva, C consultato, I informato, B backup.
 
 Stati ammessi:
-- `CONFIRMED`: responsabilita confermata dal mandato.
+- `CONFIRMED`: responsabilita confermata.
+- `FOUNDER_OBSERVATION`: osservazione di Santos su una persona o possibilita, non validata direttamente.
 - `PROPOSED`: proposta organizzativa ragionevole, non definitiva.
 - `TO_VALIDATE`: richiede intervista, prova o decisione Santos/Flavio.
 - `UNASSIGNED`: nessun owner credibile ancora individuato.
 - `EXTERNAL_REQUIRED`: richiede professionista esterno.
 - `AUTOMATION_CANDIDATE`: automatizzabile dopo stabilizzazione manuale.
 
-## Processi principali
+## Processi P0
 
-| Processo | Stato owner | R | A | C | I | B | Rischio principale | Azione necessaria |
-|---|---|---|---|---|---|---|---|---|
-| Direzione strategica | CONFIRMED | Santos | Santos | Flavio | Team chiave | Flavio per continuita operativa | Santos resta collo di bottiglia su troppe decisioni | Definire quali decisioni puo gestire Flavio |
-| Decisioni societarie ed economiche principali | CONFIRMED | Santos, Flavio | Santos, Flavio | Consulente esterno se serve | Team interessato | Nessuno | Confini societari non scritti | Stabilire soglie e decision rights |
-| Gestione richieste e lead | TO_VALIDATE | Booking/CRM owner da scegliere | Santos o Flavio | Gianchy da intervistare | Santos | Backup da definire | Lead dispersi in chat | Attivare CRM minimo e intervista candidati |
-| Prenotazione sessioni | TO_VALIDATE | Booking owner da scegliere | Santos | Flavio | Cliente | Backup da definire | Calendario non aggiornato o doppie prenotazioni | Definire regole booking e calendario unico |
-| Conferma sessione e reminder | AUTOMATION_CANDIDATE | Booking owner da scegliere | Santos | Cliente | Team studio | Automazione futura | No-show o promesse non autorizzate | Script conferma e reminder manuale |
-| Apertura e chiusura studio | TO_VALIDATE | Studio manager formato | Santos/Flavio | Spleen/Gianchy da intervistare | Persone autorizzate | Backup da definire | Accessi informali e danni | Applicare access policy prima di uso senza Santos |
-| Accoglienza cliente | TO_VALIDATE | Studio/booking owner | Santos | Gianchy da intervistare | Cliente | Backup da definire | Esperienza incoerente | Checklist accoglienza e regole pagamento |
-| Gestione sessione recording | PROPOSED | Santos o engineer formato | Santos | Artista/cliente | Booking owner | Spleen da validare | Qualita audio e file non salvati | Validare competenze tecniche prima di delega |
-| Salvataggio, naming e backup | TO_VALIDATE | Engineer/session owner | Santos | Studio manager | Catalog/release owner | Backup tecnico da definire | Perdita file | Naming standard e doppio backup obbligatorio |
-| Pagamento e controllo incassi | TO_VALIDATE | Admin/booking owner | Santos/Flavio | Contabile esterno | Cliente | Flavio da validare | Crediti non tracciati | Definire anticipo, saldo e registro incassi |
-| Aggiornamento CRM | TO_VALIDATE | CRM owner | Santos/Flavio | Booking owner | Team commerciale | Backup da definire | Dati incompleti | Stabilire campi minimi e review settimanale |
-| Gestione catalogo master | TO_VALIDATE | Catalog manager da scegliere | Santos | Release manager, artisti | Team label | Backup da definire | Metadata e asset dispersi | Compilare catalogo reale con campi obbligatori |
-| Metadata e split | TO_VALIDATE | Release/catalog owner | Santos | Artisti, producer, consulente legale se serve | Persone coinvolte | Backup da definire | Errori diritti e percentuali | Nessuna release senza split verificati |
-| Release pipeline | TO_VALIDATE | Release manager da scegliere | Santos | Catalog/content owner | Artisti interessati | Backup da definire | Ritardi e upload incompleti | Applicare timeline standard alle prossime release |
-| Produzione contenuti | TO_VALIDATE | Content owner da scegliere | Santos | Rigbo/Ivory/Gianchy da intervistare | Team | Backup da definire | Contenuti non costanti o non autorizzati | Separare contenuti personali e label |
-| Controllo attrezzatura | TO_VALIDATE | Studio manager o tecnico formato | Santos/Flavio | Spleen/Gianchy da intervistare | Team autorizzato | Backup tecnico | Danni non attribuibili | Inventario e registro manutenzioni |
-| Manutenzione tecnica | EXTERNAL_REQUIRED | Tecnico esterno quando necessario | Santos/Flavio | Studio manager | Team | Backup fornitore | Riparazioni improvvisate | Elenco fornitori e soglie intervento |
-| Contratti, privacy, fiscalita, lavoro, copyright | EXTERNAL_REQUIRED | Professionisti qualificati | Santos/Flavio | Team interessato | Persone coinvolte | Nessuno | Rischio legale/fiscale | Non usare bozze come documenti definitivi |
-| Assegnazione e monitoraggio task | TO_VALIDATE | Operations owner da scegliere | Santos/Flavio | Team | Team | Backup da definire | Tutto torna a Santos | Task board e meeting settimanale |
-| Report settimanale operativo | AUTOMATION_CANDIDATE | Operations/Admin owner | Santos/Flavio | Booking, studio, release | Team | Backup da definire | Dati non aggiornati | Report manuale prima di automazione |
+| Processo | Stato owner | R | A | C | I | B | Rischio principale | Azione necessaria | Nota validazione |
+|---|---|---|---|---|---|---|---|---|---|
+| Direzione strategica | CONFIRMED | Santos | Santos | Flavio | Team chiave | Flavio per continuita operativa | Santos collo di bottiglia | Separare decisioni strategiche da task operativi | Confermato per Santos; Flavio resta consultato/supporto |
+| Decisioni economiche principali | CONFIRMED | Santos, Flavio | Santos, Flavio | Commercialista/consulenti se serve | Team interessato | Nessuno | Spese non coordinate | Applicare soglie e registri | Confermato solo per decisioni condivise gia indicate |
+| Scelta artisti da seguire | CONFIRMED | Santos | Santos | Team artistico | Artista interessato | Nessuno | Troppe priorita artistiche | Criteri artista rilevante | Confermato per Santos |
+| Approvazione release | CONFIRMED | Santos | Santos | Artisti, release support | Team label | Nessuno | Release incomplete | Checklist split, metadata, master | Confermato per Santos |
+| Sconti e offerte fuori standard | CONFIRMED | Santos | Santos | Flavio se impatta budget | Booking/CRM | Nessuno | Margini erosi | Tracciare motivo sconto | Confermato per Santos |
+| Acquisti attrezzatura | CONFIRMED | Santos, Flavio | Santos, Flavio | Chi propone acquisto | Team | Nessuno | Acquisti non sostenibili | Cash flow e priorita gear | Confermato come approvazione condivisa |
+| Ads e spese importanti | CONFIRMED | Santos, Flavio | Santos, Flavio | Content/CRM support | Team marketing | Nessuno | Budget speso senza ritorno | Tranche settimanali e report performance | Confermato come approvazione condivisa |
+| Piccole spese operative fino a 50 euro | CONFIRMED | Chi e presente | Santos, Flavio | Team interessato | Santos, Flavio | Nessuno | Spese non rendicontate | Foto ricevuta, stesso giorno, rimborso entro fine settimana | R e anticipo variabili; approvazione/rendiconto a Santos e Flavio |
+| Completamento minimo studio | CONFIRMED | Santos | Santos | Collaboratori disponibili | Team | Nessuno definito | Apertura 1 agosto 2026 a rischio | Checklist minimo vendibile | Collaboratori solo supporto disponibile, non owner |
+| Booking e CRM | TO_VALIDATE | Santos iniziale; Flavio/Gianchy possibili supporti | Santos | Flavio/Gianchy da intervistare | Team studio | Backup da definire | Lead dispersi e Santos sovraccarico | Registro lead, booking, sessioni e incassi | Funzione da delegare, non delega completata |
+| Conferme e reminder | FOUNDER_OBSERVATION | Flavio possibile supporto | Santos | Cliente | Team studio | Automazione futura | No-show o messaggi non autorizzati | Script e prova operativa | Validazione richiesta tramite intervista diretta |
+| Recording clienti | TO_VALIDATE | Santos iniziale; Gianchy possibile supporto | Santos | Cliente/artista | Booking owner | Supporto da validare | Qualita e salvataggio file | Test tecnico e SOP sessione | Funzione da delegare solo dopo validazione |
+| Mix/master clienti | TO_VALIDATE | Santos iniziale; Gianchy assistente possibile | Santos | Cliente/artista | Booking owner | Supporto da validare | Revisioni e tempi consegna | Standard consegna 2-4 giorni | Funzione assistibile, non delega completata |
+| File clienti e backup | TO_VALIDATE | Santos iniziale; Gianchy possibile supporto | Santos | Flavio se accessi | Team studio | Backup da definire | Perdita file | Aruba Drive candidato + backup secondario | Funzione da delegare, non delega completata |
+| Archivio progetti attivi | CONFIRMED | Santos | Santos | Gianchy/Flavio da validare | Team label | Nessuno definito | File dispersi | Priorita 14 giorni su progetti attivi | Confermato esclusivamente per Santos |
+| Catalogo, metadata e split | TO_VALIDATE | Santos iniziale | Santos | Artisti, supporto da validare | Team label | Backup da definire | Errori diritti/metadata | Catalog master e checklist | Funzione da delegare progressivamente |
+| Registro economico e cassa | CONFIRMED | Santos | Santos | Flavio in urgenza; commercialista per fiscalita | Flavio | Backup da definire | Numeri non verificati | Registro separato, verifica manuale | Confermato esclusivamente per Santos come owner iniziale |
+| Report settimanale operativo/economico | AUTOMATION_CANDIDATE | Santos iniziale; Flavio possibile backup | Santos | Flavio | Team chiave | Backup da definire | Dati incompleti | Template manuale prima di automazione | Flavio possibile backup da validare |
+| Contenuti short-form ufficiali | TO_VALIDATE | Santos iniziale; Spleen/Gianchy possibili supporti | Santos | Artisti coinvolti | Team | Backup da definire | Incoerenza o contenuti non autorizzati | 7 contenuti verticali originali/settimana | Funzione da delegare, non delega completata |
+| Pubblicazione canali personali artisti | TO_VALIDATE | Artista sul proprio canale | Artista; Santos per snippet/sensibili | Santos | Team | Nessuno | Snippet inediti non autorizzati | Regola Santos + artista | Da validare per ogni artista |
+| Contratti, privacy, fiscalita, lavoro, copyright | EXTERNAL_REQUIRED | Professionisti qualificati | Santos, Flavio | Team interessato | Persone coinvolte | Nessuno | Rischio legale/fiscale | Validazione professionale | Non usare bozze come definitive |
 
 ## Casi da correggere
-- Santos e ancora approvatore o backup di troppi processi P0: e inevitabile nella fase iniziale, ma va ridotto dopo le interviste.
-- Owner mancanti o da validare: booking/CRM, studio operations, catalogo, release, contenuti, controllo economico.
-- Rigbo e Ivory possono contribuire, ma non devono approvare direttamente il proprio lavoro quando sono coinvolti standard label, budget, metadata o diritti.
-- Le aree legali, fiscali, privacy, lavoro e copyright richiedono professionisti esterni.
+
+- `TO_VALIDATE`: se lo studio raggiunge 8-10 sessioni settimanali, Santos non puo gestire anche booking, CRM, backup, contenuti, catalogo e amministrazione.
+- Flavio, Gianchy, Spleen, Ivory e Rigbo non hanno owner definitivi: le loro disponibilita e competenze sono solo `FOUNDER_OBSERVATION`.
+- Rigbo, Ivory e Spleen sono artisti/collaboratori informali da formare: non assegnare ruoli stabili prima delle interviste.
+- Le aree legali, fiscali, privacy, lavoro e copyright restano `EXTERNAL_REQUIRED`.
