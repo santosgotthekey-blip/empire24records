@@ -1,0 +1,2 @@
+session_id,booking_id,date,service,status,payment_status,is_example
+S-EXAMPLE-001,B-EXAMPLE-001,2026-07-10,registrazione,esempio,non reale,yes
