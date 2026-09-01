@@ -11,12 +11,12 @@ document.addEventListener('DOMContentLoaded', function() {
     
     window.addEventListener('load', function() {
         setTimeout(() => {
-            loader.classList.add('hidden');
+            loader?.classList.add('hidden');
         }, 1500);
     });
     
     setTimeout(() => {
-        loader.classList.add('hidden');
+        loader?.classList.add('hidden');
     }, 3000);
     
     // ============================================
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const cursor = document.getElementById('cursor');
     const cursorDot = document.getElementById('cursorDot');
     
-    if (window.matchMedia('(hover: hover)').matches) {
+    if (cursor && cursorDot && window.matchMedia('(hover: hover)').matches) {
         document.addEventListener('mousemove', function(e) {
             cursor.style.left = e.clientX + 'px';
             cursor.style.top = e.clientY + 'px';
@@ -67,6 +67,8 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         
         const backToTop = document.getElementById('backToTop');
+        if (!backToTop) return;
+
         if (window.scrollY > 500) {
             backToTop.classList.add('visible');
         } else {
@@ -145,7 +147,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     const backToTop = document.getElementById('backToTop');
-    backToTop.addEventListener('click', function() {
+    backToTop?.addEventListener('click', function() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
     
@@ -203,6 +205,7 @@ document.addEventListener('DOMContentLoaded', function() {
         btn.addEventListener('click', function(e) {
             e.stopPropagation();
             const card = this.closest('.beat-card');
+            if (!card) return;
             const audioFolder = card.getAttribute('data-audio');
             const icon = this.querySelector('i');
             
@@ -237,8 +240,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 
                 if (fileIndex >= possibleFiles.length) {
                     showNotification('error', 'Aggiungi un file .mp3 nella cartella ' + audioFolder + ' (nomi accettati: beat.mp3, audio.mp3, track.mp3, preview.mp3, song.mp3, bellla guitar piano.mp3)');
-                    icon.classList.remove('fa-pause');
-                    icon.classList.add('fa-play');
+                    icon?.classList.remove('fa-pause');
+                    icon?.classList.add('fa-play');
                     btn.style.background = '';
                     currentAudio = null;
                     currentBtnEl = null;
@@ -300,7 +303,8 @@ document.addEventListener('DOMContentLoaded', function() {
     beatBuyButtons.forEach(btn => {
         btn.addEventListener('click', function() {
             const card = this.closest('.beat-card');
-            const beatName = card.querySelector('h4').textContent;
+            if (!card) return;
+            const beatName = card.querySelector('h4')?.textContent || 'beat';
             
             const contactSection = document.getElementById('contact');
             if (contactSection) {
@@ -341,8 +345,8 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             
             const formAction = this.getAttribute('action');
-            if (formAction.includes('YOUR_FORM_ID')) {
-                showNotification('error', '⚠️ Formspree non configurato!');
+            if (!formAction) {
+                showNotification('error', 'Modulo non configurato.');
                 return;
             }
             

@@ -1,6 +1,6 @@
 # Stato progetto - Empire24 Records / GOT THE KEY STUDIOS
 
-Aggiornato localmente: 2026-08-31.
+Aggiornato localmente: 2026-09-01.
 
 ## Direzione del progetto
 
@@ -38,6 +38,7 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 - Creati asset social, favicon e anteprime dedicate per Empire24 Records e GOT THE KEY STUDIOS.
 - Allineata la formula iniziale dello studio a `50 euro / 2 ore` per la registrazione in Main Room.
 - Chiariti testi pubblici su Control Room, Vocal Booth, accompagnatori, uso studio extra e conferma manuale delle richieste.
+- Rafforzata la home Empire24 come pagina label: rimossi beat preview dimostrativi, chiariti catalogo/produzioni su richiesta, sviluppo artistico e contatti diretti.
 
 ## Non toccare senza conferma
 
@@ -51,8 +52,8 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 ## Prossime task consigliate
 
 1. Revisione contenuti home:
-   - chiarire artisti, release e servizi reali;
-   - evitare placeholder visibili non confermati.
+   - aggiungere release, artisti o prove concrete quando saranno confermati;
+   - valutare un form pubblico solo dopo test completo dell'endpoint.
 
 2. Revisione landing studio:
    - inserire foto ufficiali quando lo studio sara pronto;
