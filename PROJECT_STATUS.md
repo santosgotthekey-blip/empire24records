@@ -1,6 +1,6 @@
 # Stato progetto - Empire24 Records / GOT THE KEY STUDIOS
 
-Aggiornato localmente: 2026-07-09.
+Aggiornato localmente: 2026-08-31.
 
 ## Direzione del progetto
 
@@ -24,8 +24,8 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 ## Gia fatto
 
 - Creata la landing GOT THE KEY STUDIOS.
-- Integrato Cal.com con evento ufficiale:
-  `https://cal.com/gotthekeystudios/sessione-di-registrazione-60-minuti`
+- Integrato Cal.com con link generale dello studio:
+  `https://cal.com/gotthekeystudios`
 - Mantenuto WhatsApp come alternativa:
   `https://wa.me/393202254393`
 - Collegata la home alla landing dello studio.
@@ -35,6 +35,9 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 - Aggiunte pagine legali essenziali: privacy e termini prenotazione.
 - Aggiunti favicon e touch icon usando il logo gia presente.
 - Alleggerita la home in direzione label: navigazione piu chiara, servizi creativi e prezzi non confermati rimossi dalle preview beat.
+- Creati asset social, favicon e anteprime dedicate per Empire24 Records e GOT THE KEY STUDIOS.
+- Allineata la formula iniziale dello studio a `50 euro / 2 ore` per la registrazione in Main Room.
+- Chiariti testi pubblici su Control Room, Vocal Booth, accompagnatori, uso studio extra e conferma manuale delle richieste.
 
 ## Non toccare senza conferma
 
@@ -42,7 +45,7 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
 - `CNAME`.
 - Configurazioni GitHub Pages.
 - Prezzi, regole operative e condizioni commerciali.
-- Dati non confermati: email dedicata studio, Instagram dedicato studio, importi maggiorazioni, fee accompagnatori.
+- Dati non confermati: email dedicata studio, Instagram dedicato studio, importi maggiorazioni, eventuali costi accompagnatori.
 - Pubblicazione online: niente commit, push o deploy senza richiesta esplicita.
 
 ## Prossime task consigliate
@@ -51,9 +54,10 @@ Il sito sta passando da una semplice pagina vetrina/prenotazione studio a una pr
    - chiarire artisti, release e servizi reali;
    - evitare placeholder visibili non confermati.
 
-2. Open Graph dedicata:
-   - creare un'immagine social specifica per condivisioni;
-   - sostituire l'uso generico del logo come preview.
+2. Revisione landing studio:
+   - inserire foto ufficiali quando lo studio sara pronto;
+   - definire eventuali maggiorazioni per domenica, notte e accompagnatori;
+   - verificare link, durata, prezzo e timezone Cal.com prima della pubblicazione definitiva.
 
 3. Controllo DNS separato:
    - verificare il dominio root senza `www` nel pannello provider;

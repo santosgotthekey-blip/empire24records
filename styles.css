@@ -57,6 +57,22 @@ body {
     overflow-x: hidden;
 }
 
+.skip-link {
+    position: fixed;
+    top: 14px;
+    left: 14px;
+    z-index: 100001;
+    padding: 10px 14px;
+    background: var(--white);
+    color: var(--black);
+    font-weight: 700;
+    transform: translateY(-160%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
 /* Custom Cursor */
 .cursor {
     width: 30px;
@@ -1640,6 +1656,13 @@ ul {
     .nav-close {
         display: block;
     }
+
+    .nav-close-item {
+        position: absolute;
+        top: 22px;
+        right: 22px;
+        width: auto;
+    }
     
     .nav-menu.active {
         right: 0;
@@ -2086,5 +2109,20 @@ ul {
     .hero {
         min-height: auto;
         padding: 40px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 }

@@ -48,6 +48,16 @@ document.addEventListener('DOMContentLoaded', function() {
     const navMenu = document.getElementById('navMenu');
     const navClose = document.getElementById('navClose');
     const navLinks = document.querySelectorAll('.nav-link');
+
+    function setMobileMenu(open) {
+        if (!navToggle || !navMenu) return;
+
+        navToggle.classList.toggle('active', open);
+        navMenu.classList.toggle('active', open);
+        navToggle.setAttribute('aria-expanded', String(open));
+        navToggle.setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
+        document.body.style.overflow = open ? 'hidden' : '';
+    }
     
     function handleScroll() {
         if (window.scrollY > 100) {
@@ -70,34 +80,34 @@ document.addEventListener('DOMContentLoaded', function() {
     
     if (navToggle && navMenu) {
         navToggle.addEventListener('click', function() {
-            this.classList.toggle('active');
-            navMenu.classList.toggle('active');
-            document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+            setMobileMenu(!navMenu.classList.contains('active'));
         });
     }
 
     if (navClose && navMenu && navToggle) {
         navClose.addEventListener('click', function() {
-            navMenu.classList.remove('active');
-            navToggle.classList.remove('active');
-            document.body.style.overflow = '';
+            setMobileMenu(false);
+            navToggle.focus();
         });
     }
     
     navLinks.forEach(link => {
         link.addEventListener('click', function() {
-            if (navToggle) navToggle.classList.remove('active');
-            if (navMenu) navMenu.classList.remove('active');
-            document.body.style.overflow = '';
+            setMobileMenu(false);
         });
     });
     
     document.addEventListener('click', function(e) {
         if (!navToggle || !navMenu) return;
         if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
-            navToggle.classList.remove('active');
-            navMenu.classList.remove('active');
-            document.body.style.overflow = '';
+            setMobileMenu(false);
+        }
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && navMenu?.classList.contains('active')) {
+            setMobileMenu(false);
+            navToggle?.focus();
         }
     });
     

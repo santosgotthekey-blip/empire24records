@@ -1,0 +1,19 @@
+{
+  "name": "GOT THE KEY STUDIOS",
+  "short_name": "GTK Studios",
+  "icons": [
+    {
+      "src": "favicon/got-the-key-studios-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon/got-the-key-studios-icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#050505",
+  "background_color": "#050505",
+  "display": "standalone"
+}

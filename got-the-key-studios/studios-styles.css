@@ -319,6 +319,11 @@
     color: var(--studio-muted);
 }
 
+.studios-section-heading-centered .studios-heading-copy {
+    margin-right: auto;
+    margin-left: auto;
+}
+
 .studios-intro-copy {
     border-left: 2px solid var(--studio-purple);
     padding-left: 34px;
