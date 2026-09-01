@@ -451,7 +451,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }, { threshold: 0.1 });
     
-    document.querySelectorAll('.beat-card, .service-card, .artist-card, .value-item').forEach((el, index) => {
+    document.querySelectorAll('.beat-card, .service-card, .artist-card').forEach((el, index) => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';
         el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;

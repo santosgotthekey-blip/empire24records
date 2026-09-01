@@ -242,40 +242,47 @@
 }
 
 .studios-button {
-    min-height: 48px;
+    min-height: 52px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    padding: 12px 22px;
-    border: 1px solid transparent;
-    border-radius: 4px;
+    padding: 15px 35px;
+    border: 2px solid transparent;
+    border-radius: 5px;
     font-family: var(--font-heading);
-    font-size: 0.78rem;
-    font-weight: 700;
+    font-size: 0.9rem;
+    font-weight: 600;
     text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease, border-color 180ms ease, color 180ms ease;
 }
 
 .studios-button-primary {
-    background: var(--studio-green);
+    background: linear-gradient(135deg, var(--studio-purple), var(--studio-green));
     color: var(--studio-black);
+    border-color: transparent;
 }
 
 .studios-button-primary:hover,
 .studios-button-whatsapp:hover {
-    background: #78e48a;
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    box-shadow: 0 0 24px rgba(168, 101, 193, 0.42);
 }
 
 .studios-button-secondary {
-    border-color: #777780;
+    border-color: var(--white);
     background: rgba(0, 0, 0, 0.42);
     color: var(--white);
 }
 
 .studios-button-secondary:hover {
-    border-color: var(--studio-purple);
-    color: var(--studio-purple);
+    background: var(--white);
+    border-color: var(--white);
+    color: var(--studio-black);
+    transform: translateY(-3px);
 }
 
 .studios-intro,
@@ -392,6 +399,10 @@
     background: var(--studio-panel);
 }
 
+.studios-services .studios-section-heading {
+    max-width: 820px;
+}
+
 .studios-services-list {
     margin-top: 55px;
     border-bottom: 1px solid var(--studio-line);
@@ -403,6 +414,7 @@
     gap: 60px;
     padding: 38px 0;
     border-top: 1px solid var(--studio-line);
+    background: linear-gradient(90deg, rgba(169, 92, 255, 0.04), transparent 42%);
 }
 
 .studios-service-title {
@@ -744,7 +756,7 @@
 
 .studios-button-whatsapp {
     width: 100%;
-    background: var(--studio-green);
+    background: linear-gradient(135deg, var(--studio-purple), var(--studio-green));
     color: var(--studio-black);
 }
 
@@ -900,10 +912,19 @@
 
     .studios-hero-actions {
         flex-direction: column;
-        align-items: stretch;
-        max-width: 360px;
+        align-items: center;
+        max-width: 280px;
         margin-right: auto;
         margin-left: auto;
+    }
+
+    .studios-hero-actions .studios-button {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 20px;
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        white-space: nowrap;
     }
 
     .studios-intro,
