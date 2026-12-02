@@ -1,0 +1,69 @@
+/* Shared visual identity for the label, studio, and booking flow. */
+:root {
+  --ink: #171815;
+  --paper: #f2efe7;
+  --accent: #e7fa79;
+  --studio-purple: #d3e86e;
+  --studio-green: #e7fa79;
+  --studio-gold: #e7fa79;
+  --neon-purple: #d3e86e;
+  --neon-green: #e7fa79;
+  --accent-gradient: linear-gradient(90deg,#d3e86e,#e7fa79);
+  --font-heading: Inter, Arial, sans-serif;
+  --text-gray: #bfbfb5;
+}
+body {font-family: Inter, Arial, sans-serif;}
+.loader,.cursor,.cursor-dot,.hero-particles,.hero-scroll,.section-line,.studios-item-number {display:none;}
+body,body a,body button {cursor:auto;}
+body a,body button {cursor:pointer;}
+.navbar,.studios-header {background:#171815; border-bottom:1px solid #44453c;}
+.hero {background:var(--paper);color:var(--ink);min-height:0;display:block;}
+.hero-bg {background:transparent;overflow:hidden;}
+.hero-bg::before {
+  inset:16% -9% auto auto;width:48vw;aspect-ratio:1;border-radius:50%;
+  opacity:1;filter:none;background:
+    radial-gradient(circle,#272822 0 1%,#ceda7d 1.2% 19%,#161713 19.5% 21%,transparent 21.3%),
+    conic-gradient(from 25deg,transparent,#ffffff29,transparent 25%,#ffffff18,transparent 58%,#ffffff23,transparent),
+    repeating-radial-gradient(circle,#242522 0 2px,#373832 3px,#22231f 4px);
+}
+.hero-overlay {display:none;}
+.hero-content {max-width:1220px;margin:auto;text-align:left;padding:clamp(110px,12vw,165px) 5vw 72px;}
+.hero-badge,.studios-eyebrow,.studios-kicker,.section-tag {font:700 .77rem/1.4 Inter,Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;}
+.hero-badge {color:#505248;margin-bottom:24px;}
+.hero-title,.studios-hero-content h1 {font:800 clamp(3rem,6.6vw,6.8rem)/.97 Inter,Arial,sans-serif;letter-spacing:-.065em;text-shadow:none;}
+.hero-title {max-width:10ch;color:var(--ink);}
+.hero-tagline {max-width:43ch;color:#41433a;font:400 1.1rem/1.55 Inter,Arial,sans-serif;letter-spacing:0;margin:20px 0 26px;}
+.hero-buttons {display:grid;max-width:410px;gap:7px;justify-content:stretch;}
+.hero-buttons .btn {width:100%;max-width:none;min-height:46px;justify-content:space-between;border:1px solid #a6a69a;border-radius:4px;padding:10px 16px;font:650 .96rem/1.4 Inter,Arial,sans-serif;text-transform:none;letter-spacing:0;color:var(--ink);background:var(--paper);box-shadow:none;}
+.hero-buttons .btn::after {content:'↗';position:static;background:none;width:auto;height:auto;}
+.hero-buttons .btn-primary,.hero-buttons .btn:hover {background:var(--ink);color:var(--paper);}
+.hero-content>p:last-of-type {max-width:50ch;margin-top:12px;font-size:.81rem;color:#54564c;}
+.section-title,.studios-section-heading h2,.legal-main h1 {font-family:Inter,Arial,sans-serif;letter-spacing:-.055em;line-height:1.04;}
+.services {background:#20211d;}
+.services .section-header,.beats .section-header,.artists .section-header {text-align:left;}
+.services-grid,.catalog-grid {gap:14px;}
+.service-card,.catalog-card,.artist-card,.studios-environment-item,.studios-rental-card,.studios-booking-panel {border:1px solid #494b40;border-radius:8px;background:#282923;box-shadow:none;}
+.service-card h3,.artist-info h3 {font-family:var(--font-heading);letter-spacing:-.035em;}
+.service-price .price-amount {font-weight:750;color:var(--accent);}
+.studios-hero {background:#20211d;}
+.studios-hero-image {opacity:.22;}
+.studios-hero-content h1 {color:var(--paper);}
+.studios-button-primary {background:var(--accent);color:#171815;border-color:var(--accent);}
+.artist-info a.producer-listen {display:inline-flex;color:var(--accent);padding:10px 0;font-weight:650;}
+.legal-page,.booking-entry {background:var(--paper);color:var(--ink);}
+.legal-main,.booking-entry main {background:var(--paper);color:var(--ink);max-width:800px;margin:auto;padding:56px clamp(20px,5vw,64px);}
+.legal-main :is(h1,h2,h3,p,li,a),.booking-entry main :is(h1,p) {color:var(--ink);}
+.legal-section {background:transparent;border:0;border-top:1px solid #bbbcb0;border-radius:0;padding:24px 0;}
+.legal-main a {text-decoration:underline;text-underline-offset:3px;}
+a:focus-visible,button:focus-visible {outline:3px solid #6089ec;outline-offset:3px;}
+@media(max-width:700px){
+  .hero-content {padding:104px 22px 36px;}
+  .hero-bg::before {width:160px;top:93px;right:-109px;}
+  .hero-title {font-size:clamp(2.85rem,12vw,4.4rem);max-width:10.4ch;}
+  .hero-badge {margin-bottom:20px;}
+  .hero-tagline {font-size:1rem;}
+  .services-grid,.catalog-grid,.artists-grid {grid-template-columns:1fr;}
+  .service-card,.catalog-card {padding:22px;}
+  .studios-hero-content h1 {font-size:clamp(3.1rem,13vw,5rem);}
+  .section-title {font-size:clamp(2.1rem,9vw,3rem);}
+}
